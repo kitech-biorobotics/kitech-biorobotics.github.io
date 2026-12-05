@@ -1,6 +1,6 @@
 /* Team sections use the theme's people block and Bootstrap navigation. */
 .network-icon .scholar-link-label {
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   vertical-align: middle;
 }
 
@@ -14,6 +14,11 @@
 
   .portrait-title {
     overflow-wrap: anywhere;
+
+    h3 {
+      font-size: 0.875rem;
+      line-height: 1.4;
+    }
   }
 
   .team-avatar-link {

@@ -11,9 +11,15 @@ The owner subsequently excluded the following four journal papers because they d
 - `2013-kim-local-property-characterization-of-prostate-glands-using-inhomogeneous-modeling-based`
 - `2023-park-stiffness-switchable-hydrostatic-transmission-toward-safe-physical-humanrobot-interaction`
 
-After these exclusions, the collection contained **43 publications: 29 journal articles and 14 conference publications**. The subsequent [CV review](ahn-cv-update.md) added one verified ASPE conference publication, bringing the current collection to **44 publications: 29 journal articles and 15 conference publications**, with 41 DOI links and three official program/abstract/proceedings links. Citation and duplicate Source Document buttons are hidden in publication views. The import counts and mappings below document the original 47-record import, before these exclusions and the CV review.
+The owner later explicitly excluded one additional journal paper. It must also remain excluded from imports:
 
-## Final union
+- `2014-kim-digital-rectal-examination-in-a-simulated-environment-using-sweeping-palpation` — *Digital rectal examination in a simulated environment using sweeping palpation and mechanical localization*, DOI `10.1007/s12541-013-0321-6`.
+
+The current collection contains **43 publications: 28 journal articles and 15 conference publications**, with 40 DOI links and three official program/abstract/proceedings links. Citation and duplicate Source Document buttons are hidden in publication views.
+
+Historically, the first four exclusions reduced the collection to 43 publications (29 journal articles and 14 conference publications). The subsequent [CV review](ahn-cv-update.md) added one verified ASPE conference publication, producing 44 publications before the additional exclusion above. The import counts and mappings below document the original 47-record import, before all five exclusions and the CV review.
+
+## Original import union (historical)
 
 | Set | Verified selected records | Existing records merged | New records |
 | --- | ---: | ---: | ---: |
@@ -47,7 +53,7 @@ After these exclusions, the collection contained **43 publications: 29 journal a
 - All Source buttons use HTTPS. Four legacy HTTP Springer destinations were directly checked (HTTP 200, matching article title) and changed to their canonical HTTPS article URLs.
 - Cupping paper DOI `10.19852/j.cnki.jtcm.2021.05.015` is explicitly indexed by [PubMed PMID 34708641](https://pubmed.ncbi.nlm.nih.gov/34708641/). Since Crossref lookup is unavailable for this DOI and resolver access is restricted, Source links to that verified PubMed record instead of duplicating the DOI resolver.
 
-## Selected record mapping
+## Original import record mapping (historical)
 
 | Site page bundle | Publication year | Scope membership | DOI / official source |
 | --- | ---: | --- | --- |

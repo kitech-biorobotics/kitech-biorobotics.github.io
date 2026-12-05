@@ -1,0 +1,82 @@
+/* One bounded page width, with a smaller desktop type scale and readable mobile text. */
+:root {
+  --lab-content-width: 1120px;
+  --lab-page-gutter: 20px;
+}
+
+html {
+  font-size: 16px;
+}
+
+@media (min-width: 992px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+.container,
+.container-xl,
+.universal-wrapper {
+  width: 100%;
+  max-width: var(--lab-content-width);
+  margin-inline: auto;
+  padding-inline: var(--lab-page-gutter);
+}
+
+/* Long-form articles retain the theme's narrower 760px reading column. */
+h1 {
+  font-size: 2rem;
+}
+
+.home-section {
+  padding-block: 3rem;
+}
+
+#navbar-main {
+  padding-inline: 0;
+  font-size: 1rem;
+
+  > .container-xl {
+    padding-inline: var(--lab-page-gutter);
+  }
+
+  .navbar-brand {
+    font-size: 1.05rem;
+  }
+
+  .dropdown-menu {
+    font-size: 1rem;
+  }
+}
+
+/* Compact summaries should not become tiny when the overall type scale changes. */
+.media.stream-item .article-style {
+  font-size: .95rem;
+}
+
+@media (max-width: 991px) {
+  #navbar-main {
+    .navbar-brand-mobile-wrapper {
+      left: 56px;
+      right: 56px;
+    }
+
+    .navbar-brand {
+      max-width: 100%;
+      font-size: 1rem;
+      line-height: 1.15;
+      white-space: normal;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  :root {
+    --lab-page-gutter: 16px;
+  }
+
+  .home-section {
+    padding-block: 2rem;
+  }
+}

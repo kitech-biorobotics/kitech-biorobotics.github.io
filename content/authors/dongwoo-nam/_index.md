@@ -1,7 +1,7 @@
 ---
-title: Dong-woo Nam
+title: Dongwoo Nam
 slug: dongwoo-nam
-first_name: Dong-woo
+first_name: Dongwoo
 last_name: Nam
 superuser: false
 role: PhD graduate (Feb. 2024)
@@ -11,6 +11,6 @@ user_groups:
   - Alumni
 ---
 
-Dong-woo Nam completed his PhD in February 2024.
+Dongwoo Nam completed his PhD in February 2024.
 
 His doctoral research at the University of Science and Technology (UST) was supervised by Dr. Bummo Ahn, with supervision documented for 2017–2021.
