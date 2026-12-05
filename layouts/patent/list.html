@@ -1,0 +1,38 @@
+{{ define "main" }}
+  <main class="universal-wrapper lab-patents" aria-labelledby="patents-heading">
+    <header class="lab-patents__intro">
+      <h1 id="patents-heading">{{ .Title }}</h1>
+      {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+    </header>
+
+    {{ $records := site.Data.patents.records | default slice }}
+    {{ range slice (dict "id" "international-patents" "title" "International Patents" "korean" false) (dict "id" "korean-patents" "title" "Korean Patents" "korean" true) }}
+      {{ $group := where $records "country" "ne" "KR" }}
+      {{ if .korean }}{{ $group = where $records "country" "KR" }}{{ end }}
+      {{ $group = sort $group "grant_date" "desc" }}
+      {{ if $group }}
+        <section class="patent-section" id="{{ .id }}" aria-labelledby="{{ .id }}-heading">
+          <h2 id="{{ .id }}-heading">{{ .title }}</h2>
+          <ol class="patent-list" role="list" reversed start="{{ len $group }}">
+            {{ range $index, $record := $group }}
+              <li class="patent-entry">
+                <span class="patent-number" aria-hidden="true">{{ printf "%02d" (sub (len $group) $index) }}</span>
+                <div class="patent-entry__body">
+                  <h3>{{ .title_en }}</h3>
+                  {{ with .title_ko }}<p class="patent-title-ko" lang="ko">{{ . }}</p>{{ end }}
+                  <p class="patent-details">
+                    <strong>{{ .country }} {{ .display_number }}</strong>
+                    {{ with .grant_date }}<span>Granted <time datetime="{{ . }}">{{ time.Format "January 2, 2006" . }}</time></span>{{ end }}
+                  </p>
+                  {{ with .inventors }}<p class="patent-inventors">Inventors: {{ delimit . ", " }}</p>{{ end }}
+                  <p class="patent-assignee">Assignee: {{ .assignee }}</p>
+                  <a class="btn btn-outline-primary btn-sm patent-source" href="{{ .source_url }}" target="_blank" rel="noopener" aria-label="Patent details for {{ .country }} {{ .display_number }}">Patent details</a>
+                </div>
+              </li>
+            {{ end }}
+          </ol>
+        </section>
+      {{ end }}
+    {{ end }}
+  </main>
+{{ end }}

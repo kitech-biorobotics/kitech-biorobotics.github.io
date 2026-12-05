@@ -1,0 +1,210 @@
+{
+  "records": [
+    {
+      "country": "US",
+      "display_number": "11,413,182",
+      "title_en": "Cervical brace",
+      "title_ko": "경추 보조장치",
+      "grant_date": "2022-08-16",
+      "inventors": [
+        "Bum Mo Ahn"
+      ],
+      "assignee": "Korea Institute of Industrial Technology",
+      "source_url": "https://patents.google.com/patent/US11413182B2/en",
+      "application_number": "15/556,423",
+      "family_id": "56344651",
+      "publication_number": "US11413182B2"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-2299424",
+      "title_en": "System and method for recognizing behavior based on deep learning",
+      "title_ko": "딥러닝 기반 행동인식 시스템 및 방법",
+      "grant_date": "2021-09-01",
+      "inventors": [
+        "안범모",
+        "이준우"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR102299424B1/ko",
+      "application_number": "10-2020-0012417",
+      "family_id": "77314060",
+      "publication_number": "KR102299424B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-2279467",
+      "title_en": "Suture Training System",
+      "title_ko": "봉합술 트레이닝 시스템",
+      "grant_date": "2021-07-14",
+      "inventors": [
+        "안범모",
+        "최운재"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR102279467B1/ko",
+      "application_number": "10-2019-0151527",
+      "family_id": "76375954",
+      "publication_number": "KR102279467B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-2265265",
+      "title_en": "Flexible sensor apparatus and preparing method for the same",
+      "title_ko": "유연센서 장치 및 제조방법",
+      "grant_date": "2021-06-09",
+      "inventors": [
+        "안범모",
+        "남동우"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR102265265B1/ko",
+      "application_number": "10-2019-0070916",
+      "family_id": "74089056",
+      "publication_number": "KR102265265B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-2259977",
+      "title_en": "Capacitive Sensor for Sensing Expend and Sensing Structure for Gait having the Same and Method for Manufacturing the Same",
+      "title_ko": "신축감지 정전용량센서 및 이를 포함하는 보행분석 센싱 구조체 및 신축감지 정전용량센서의 제조방법",
+      "grant_date": "2021-05-27",
+      "inventors": [
+        "안범모",
+        "남동우"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR102259977B1/ko",
+      "application_number": "10-2019-0126444",
+      "family_id": "75744086",
+      "publication_number": "KR102259977B1"
+    },
+    {
+      "country": "US",
+      "display_number": "10,890,896",
+      "title_en": "Monitoring device and method thereof",
+      "title_ko": "모니터링 장치 및 이의 방법",
+      "grant_date": "2021-01-12",
+      "inventors": [
+        "Gi Hun Yang",
+        "Ji Woong Han",
+        "Bummo Ahn"
+      ],
+      "assignee": "Korea Institute of Industrial Technology",
+      "source_url": "https://patents.google.com/patent/US10890896B2/en",
+      "application_number": "16/486,658",
+      "family_id": "63170680",
+      "publication_number": "US10890896B2"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1964144",
+      "title_en": "Indenter for the diagnosis of diabetic foot",
+      "title_ko": "당뇨발 진단 인덴터 및 당뇨발 진단 방법",
+      "grant_date": "2019-03-26",
+      "inventors": [
+        "안범모",
+        "최운재"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101964144B1/ko",
+      "application_number": "10-2017-0073895",
+      "family_id": "64960193",
+      "publication_number": "KR101964144B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1930509",
+      "title_en": "Separable drug infusion device for telemedicine, Image processing device including the same, and System having the same",
+      "title_ko": "원격진료를 위한 분리형 약물주입기와 이를 포함하는 영상처리장치 및 시스템",
+      "grant_date": "2018-12-12",
+      "inventors": [
+        "고철웅",
+        "안범모"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101930509B1/ko",
+      "application_number": "10-2016-0099229",
+      "family_id": "61229606",
+      "publication_number": "KR101930509B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1915238",
+      "title_en": "Rehabilitation device for hand and virtual reality rehabilitation training system comprising the same",
+      "title_ko": "손 재활 장치 및 이를 포함한 가상현실 재활 훈련 시스템",
+      "grant_date": "2018-10-30",
+      "inventors": [
+        "안범모"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101915238B1/ko",
+      "application_number": "10-2016-0029655",
+      "family_id": "60034193",
+      "publication_number": "KR101915238B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1914136",
+      "title_en": "Rehabilitation device for hand",
+      "title_ko": "손 재활 운동 장치",
+      "grant_date": "2018-10-26",
+      "inventors": [
+        "안범모",
+        "양기훈"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101914136B1/ko",
+      "application_number": "10-2017-0066240",
+      "family_id": "64328474",
+      "publication_number": "KR101914136B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1906816",
+      "title_en": "An apparatus for monitoring and a method of the same",
+      "title_ko": "모니터링 장치 및 이의 방법",
+      "grant_date": "2018-10-04",
+      "inventors": [
+        "양기훈",
+        "한지웅",
+        "안범모"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101906816B1/ko",
+      "application_number": "10-2017-0021761",
+      "family_id": "63170680",
+      "publication_number": "KR101906816B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1823227",
+      "title_en": "A cervical brace",
+      "title_ko": "경추 보조장치",
+      "grant_date": "2018-01-23",
+      "inventors": [
+        "안범모"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101823227B1/ko",
+      "application_number": "10-2016-0025931",
+      "family_id": "59967706",
+      "publication_number": "KR101823227B1"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-1633910",
+      "title_en": "A cervical brace",
+      "title_ko": "경추 보조장치",
+      "grant_date": "2016-06-21",
+      "inventors": [
+        "안범모"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR101633910B1/ko",
+      "application_number": "10-2015-0032621",
+      "family_id": "56344651",
+      "publication_number": "KR101633910B1"
+    }
+  ]
+}

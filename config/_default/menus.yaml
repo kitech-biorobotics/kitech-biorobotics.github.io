@@ -35,3 +35,7 @@ main:
   - name: News
     url: /post/
     weight: 40
+
+  - name: Patents
+    url: /patent/
+    weight: 35

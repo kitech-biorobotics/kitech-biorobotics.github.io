@@ -1,6 +1,6 @@
 # KITECH Bio-Robotics Lab
 
-[Website](https://kitech-biorobotics.github.io/) · [Team](https://kitech-biorobotics.github.io/people/) · [Publications](https://kitech-biorobotics.github.io/publication/) · [News](https://kitech-biorobotics.github.io/post/)
+[Website](https://kitech-biorobotics.github.io/) · [Team](https://kitech-biorobotics.github.io/people/) · [Publications](https://kitech-biorobotics.github.io/publication/) · [Patents](https://kitech-biorobotics.github.io/patent/) · [News](https://kitech-biorobotics.github.io/post/)
 
 [![Build and deploy](https://github.com/kitech-biorobotics/kitech-biorobotics.github.io/actions/workflows/publish.yaml/badge.svg)](https://github.com/kitech-biorobotics/kitech-biorobotics.github.io/actions/workflows/publish.yaml)
 
@@ -20,6 +20,7 @@ See the [한국어 편집 안내](CONTRIBUTING.md) for member, publication, and 
 | Member profiles and admission order | [`content/authors/`](content/authors/) |
 | Team sections | [`content/people/index.md`](content/people/index.md) |
 | Publications and citation exports | [`content/publication/`](content/publication/) and [`publications.bib`](publications.bib) |
+| Patent titles, registration numbers, and record links | [`data/patents.json`](data/patents.json) |
 | News stories | [`content/post/`](content/post/) |
 | Navigation | [`config/_default/menus.yaml`](config/_default/menus.yaml) |
 | Site appearance and custom layouts | [`assets/scss/`](assets/scss/) and [`layouts/`](layouts/) |
