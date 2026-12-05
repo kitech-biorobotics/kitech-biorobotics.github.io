@@ -2,6 +2,8 @@
 title: Sungeun Kim
 first_name: Sungeun
 last_name: Kim
+# Admission order confirmed by the lab; not an enrollment year.
+enrollment_order: 3
 role: Graduate Student<br>(Master program)
 
 user_groups:

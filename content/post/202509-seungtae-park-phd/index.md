@@ -2,6 +2,7 @@
 title: "Seungtae Park begins his PhD"
 event_date: "2025-09-01"
 event_date_label: "September 2025"
+event_date_precision: month
 date: "2025-09-01"
 publishDate: "2025-09-01"
 show_date: false

@@ -2,6 +2,7 @@
 title: "Full-body motion-data platform featured by DongA Science"
 event_date: "2026-10-14"
 event_date_label: "October 14, 2026"
+event_date_precision: day
 date: "2026-10-14"
 publishDate: "2026-10-14"
 show_date: false

@@ -1,0 +1,11 @@
+{{/* One primary link per publication; keep program/abstract access when no DOI exists. */}}
+{{ $page := .page }}
+{{ $small := .is_list }}
+{{ with $page.Params.doi }}
+<a class="btn btn-outline-primary btn-page-header{{ if $small }} btn-sm{{ end }}" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>
+{{ else }}
+  {{ with $page.Params.url_source }}
+    {{ $label := cond (eq $page.Params.publication_subtype "conference-abstract") "Abstract" "Program" }}
+<a class="btn btn-outline-primary btn-page-header{{ if $small }} btn-sm{{ end }}" href="{{ . | relURL }}" target="_blank" rel="noopener">{{ $label }}</a>
+  {{ end }}
+{{ end }}

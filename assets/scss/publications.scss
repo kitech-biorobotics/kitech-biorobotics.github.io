@@ -1,0 +1,22 @@
+/* Keep the theme's citation typography, with a compact hanging number. */
+.publication-citation {
+  display: grid;
+  grid-template-columns: 2ch minmax(0, 1fr);
+  column-gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.publication-number {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: inherit;
+}
+
+.publication-citation-body {
+  min-width: 0;
+}
+
+.publication-links {
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+}

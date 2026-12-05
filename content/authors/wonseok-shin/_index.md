@@ -4,8 +4,6 @@ title: Wonseok Shin
 first_name: Wonseok
 last_name: Shin
 
-authors:
-  - wshin
 
 superuser: false
 

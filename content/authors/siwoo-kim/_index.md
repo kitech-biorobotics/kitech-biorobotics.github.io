@@ -2,6 +2,8 @@
 title: Siwoo Kim
 first_name: Siwoo
 last_name: Kim
+# Admission order confirmed by the lab; not an enrollment year.
+enrollment_order: 2
 role: Graduate Student<br>(Master program)
 
 user_groups:

@@ -2,6 +2,17 @@
 
 This extends the initial Suncheol Kwon import documented in [publications.md](publications.md). Checked 5 December 2026.
 
+## Subsequent affiliation exclusions
+
+The owner subsequently excluded the following four journal papers because they do not list a KITECH affiliation. They were removed from the page bundles and `publications.bib`; do not re-import them solely because they appear in an investigator's publication history.
+
+- `2022-jmmb-sleepmonitoring`
+- `2012-ahn-robotic-palpation-and-mechanical-property-characterization-for-abnormal-tissue-localization`
+- `2013-kim-local-property-characterization-of-prostate-glands-using-inhomogeneous-modeling-based`
+- `2023-park-stiffness-switchable-hydrostatic-transmission-toward-safe-physical-humanrobot-interaction`
+
+The current collection is **43 publications: 29 journal articles and 14 conference publications**, with 41 DOI links and two official program/abstract links. Citation and duplicate Source Document buttons are hidden in publication views. The import counts and mappings below document the original 47-record import, before these exclusions.
+
 ## Final union
 
 | Set | Verified selected records | Existing records merged | New records |
