@@ -15,7 +15,7 @@
 | 논문 목록 구성·버튼 | [`content/publication/_index.md`](content/publication/_index.md), `layouts/partials/views/publication-citation.html`, `layouts/partials/publications/links.html` |
 | 뉴스 기사 | `content/post/<기사-slug>/index.md` |
 | 뉴스 목록·페이지 이동 | [`layouts/post/list.html`](layouts/post/list.html) |
-| 디자인·동작 | `assets/scss/`의 기능별 파일, `assets/js/team-navigation.js`, 관련 `layouts/` 파일 |
+| 디자인·동작 | `assets/scss/`의 기능별 파일, `assets/js/navigation.js`, 관련 `layouts/` 파일 |
 | 변경 근거와 검증 기록 | [`_tools/content-audit/`](_tools/content-audit/) |
 
 ## 멤버 추가·이동

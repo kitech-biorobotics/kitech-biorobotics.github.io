@@ -24,9 +24,16 @@
                     <strong>{{ .country }} {{ .display_number }}</strong>
                     {{ with .grant_date }}<span>Granted <time datetime="{{ . }}">{{ time.Format "January 2, 2006" . }}</time></span>{{ end }}
                   </p>
-                  {{ with .inventors }}<p class="patent-inventors">Inventors: {{ delimit . ", " }}</p>{{ end }}
-                  <p class="patent-assignee">Assignee: {{ .assignee }}</p>
-                  <a class="btn btn-outline-primary btn-sm patent-source" href="{{ .source_url }}" target="_blank" rel="noopener" aria-label="Patent details for {{ .country }} {{ .display_number }}">Patent details</a>
+                  {{ with .inventors }}
+                    <p class="patent-inventors">Inventors: {{ delimit . ", " }}</p>
+                  {{ else }}
+                    {{ with .inventor_note }}<p class="patent-inventors">{{ . }}</p>{{ end }}
+                  {{ end }}
+                  {{ with .assignee }}<p class="patent-assignee">Assignee: {{ . }}</p>{{ end }}
+                  {{ with .source_url }}
+                    {{ $sourceLabel := $record.source_label | default "Patent details" }}
+                    <a class="btn btn-outline-primary btn-sm patent-source" href="{{ . }}" target="_blank" rel="noopener" aria-label="{{ $sourceLabel }} for {{ $record.country }} {{ $record.display_number }}">{{ $sourceLabel }}</a>
+                  {{ end }}
                 </div>
               </li>
             {{ end }}

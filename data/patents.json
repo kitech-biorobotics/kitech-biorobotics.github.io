@@ -1,6 +1,33 @@
 {
   "records": [
     {
+      "country": "KR",
+      "display_number": "10-3048822",
+      "title_en": "Planetary gear device design method and planetary gear device designed using the same",
+      "title_ko": "유성기어장치 설계방법 및 이를 이용하여 설계된 유성기어장치",
+      "grant_date": "2026-11-11",
+      "inventor_note": "Inventors include Suncheol Kwon",
+      "source_url": "https://suncheolkwon.github.io/patents/",
+      "source_label": "Personal record"
+    },
+    {
+      "country": "KR",
+      "display_number": "10-2851934",
+      "title_en": "Leg joint robot",
+      "title_ko": "다리 관절 로봇",
+      "grant_date": "2025-08-25",
+      "inventors": [
+        "권순철",
+        "신원석",
+        "안범모"
+      ],
+      "assignee": "한국생산기술연구원",
+      "source_url": "https://patents.google.com/patent/KR102851934B1/ko",
+      "application_number": "10-2024-0003399",
+      "family_id": "96550368",
+      "publication_number": "KR102851934B1"
+    },
+    {
       "country": "US",
       "display_number": "11,413,182",
       "title_en": "Cervical brace",
