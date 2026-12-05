@@ -6,7 +6,7 @@ Updated 2026-12-05. Scope: `content/post/**`. No repository commits were created
 
 - All published posts have explicit `date`, `publishDate`, and `event_date` values. None is later than 2026-12-05, so a normal Hugo build should include them without `--buildFuture`.
 - For events supplied only as a month, the first day is an internal sorting/publication value, **not an asserted event day**. These posts use `event_date_label`, `show_date: false`, a month in the summary, and a month-only line in the body. They must not display the internal first-day value as the actual event date.
-- Month-only events: Dong-woo Nam PhD (February 2024), UR award (July 2025), Seungtae Park master's completion (August 2025), his PhD enrollment (September 2025), Ji-hoon Kang master's completion (February 2026), AirX Robotics establishment (December 2026).
+- Month-only events: Dongwoo Nam PhD (February 2024), UR award (July 2025), Seungtae Park master's completion (August 2025), his PhD enrollment (September 2025), Ji-hoon Kang master's completion (February 2026), AirX Robotics establishment (December 2026).
 - The former Ji-hoon Kang placeholder used February 15; that unsupported day has been removed from visible content.
 - The former `202603-student-joined` entry was a sample draft, not a verified event. It was removed during repository cleanup; news examples now live in `CONTRIBUTING.md` instead of the content tree.
 
@@ -14,7 +14,7 @@ Updated 2026-12-05. Scope: `content/post/**`. No repository commits were created
 
 The degree completions/enrollment and AirX Robotics establishment are based on the user's explicit updates, not inferred from public profiles. No degree university, thesis title, future employer, company product, investment, official company URL, or exact event day has been invented.
 
-- February 2024: Dong-woo Nam completed his PhD.
+- February 2024: Dongwoo Nam completed his PhD.
 - August 2025: Seungtae Park completed his master's degree.
 - September 2025: Seungtae Park began his PhD.
 - February 2026: Ji-hoon Kang completed his master's degree.

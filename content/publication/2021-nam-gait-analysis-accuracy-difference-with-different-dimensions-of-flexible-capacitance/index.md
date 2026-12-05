@@ -2,7 +2,7 @@
 date: '2021-08-05'
 title: Gait Analysis Accuracy Difference with Different Dimensions of Flexible Capacitance Sensors
 authors:
-- DongWoo Nam
+- Dongwoo Nam
 - Bummo Ahn
 publication_types:
 - article-journal

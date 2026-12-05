@@ -7,7 +7,7 @@ Reviewed 5 December 2026 against an owner-provided historical CV and published r
 - Bummo Ahn remains Group Leader and Principal Investigator. The profile now includes the CV's research interests, degrees, professional appointments, teaching, and honors. Open-ended historical appointments are described by their appointment dates rather than asserted as current positions.
 - The original Word table vertically merges the October 2011–December 2012 date across the Massachusetts General Hospital and Harvard Medical School rows; both appointments use that period.
 - Jongha Won is added as an M.S. alumnus of UST, with supervision in 2015–2016. Woonjae Choi and Junwoo Lee have M.S./UST and supervision periods of 2016–2020 and 2017–2020 respectively.
-- Dong-woo Nam's February 2024 PhD completion, supplied by the owner more recently, is preserved. The historical CV's 2017–2021 doctoral supervision record is described separately.
+- Dongwoo Nam's February 2024 PhD completion, supplied by the owner more recently, is preserved. The historical CV's 2017–2021 doctoral supervision record is described separately.
 - Supervision periods are not converted into unverified admission or graduation dates. Existing student ordering remains unchanged. Jiwoong Han is not added to Team or Alumni.
 
 ## Publications
@@ -18,7 +18,7 @@ One record was added: **Eye Trauma Module Systems (Eye Motion and Pupil Contract
 
 - The [ASPE-authorized proceedings table of contents](https://www.proceedings.com/content/047/047966webtoc.pdf#page=6) identifies the title, B. Ahn, KITECH, the 21 April poster session, and starting page 106. No unverified ending page or DOI is assigned.
 - The official title omits the extra word “Light” found in the CV. The site and both citation exports follow the published title.
-- Current total: **44 publications, 29 journal articles and 15 conference publications**. There are 41 DOI links and three non-DOI official source links.
+- At completion of this CV review, the total was **44 publications, 29 journal articles and 15 conference publications**, with 41 DOI links and three non-DOI official source links. A [subsequent owner exclusion](researcher-publications.md#subsequent-affiliation-exclusions) reduced the current collection to **43 publications, 28 journal articles and 15 conference publications**, with 40 DOI links and three non-DOI official source links.
 - Six candidates without a matching published record remain outside the public collection, following the owner's explicit selection. Their comparison notes are retained separately for the owner's review. This does not establish that the works were never published.
 
 ## Patents

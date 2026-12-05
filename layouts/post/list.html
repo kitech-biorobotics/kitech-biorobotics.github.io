@@ -2,38 +2,18 @@
   {{ $news := sort .RegularPages "Params.event_date" "desc" }}
   {{ $paginator := .Paginate $news 10 }}
 
-  <main class="universal-wrapper news-board" aria-labelledby="news-heading">
-    <header class="news-board__intro">
+  <main class="universal-wrapper news-feed news-clean" aria-labelledby="news-heading">
+    <header class="news-feed__intro">
       <h1 id="news-heading">{{ .Title }}</h1>
       {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
     </header>
 
     {{ if $news }}
-      <p class="news-board__count">
-        {{ $paginator.TotalNumberOfElements }} updates
-        <span aria-hidden="true">&middot;</span>
-        Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}
-      </p>
-
-      <div class="news-board__columns" aria-hidden="true">
-        <span>Date</span><span>News</span><span>Category</span>
-      </div>
-      <ol class="news-board__list" aria-label="Latest news, newest first">
-        {{ range $paginator.Pages }}
-          {{ $eventDate := .Params.event_date | default .Date }}
-          {{ $dateValue := time.Format "2006-01-02" $eventDate }}
-          {{ if eq .Params.event_date_precision "month" }}
-            {{ $dateValue = time.Format "2006-01" $eventDate }}
-          {{ end }}
-          <li class="news-board__row">
-            <time class="news-board__date" datetime="{{ $dateValue }}">
-              {{ .Params.event_date_label | default (time.Format "January 2, 2006" $eventDate) }}
-            </time>
-            <h2 class="news-board__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-            <span class="news-board__category">{{ with .Params.tags }}{{ index . 0 }}{{ else }}Lab{{ end }}</span>
-          </li>
+      <div class="news-feed__list" aria-label="Latest news, newest first">
+        {{ range $index, $post := $paginator.Pages }}
+          {{ partial "functions/render_view" (dict "page" $ "item" . "view" "compact" "index" $index) }}
         {{ end }}
-      </ol>
+      </div>
 
       {{ if gt $paginator.TotalPages 1 }}
         <nav class="news-pagination" aria-label="News pages">

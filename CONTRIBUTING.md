@@ -14,7 +14,7 @@
 | 특허 등록정보·명칭·상세 링크 | [`data/patents.json`](data/patents.json), [`content/patent/_index.md`](content/patent/_index.md) |
 | 논문 목록 구성·버튼 | [`content/publication/_index.md`](content/publication/_index.md), `layouts/partials/views/publication-citation.html`, `layouts/partials/publications/links.html` |
 | 뉴스 기사 | `content/post/<기사-slug>/index.md` |
-| 뉴스 게시판·페이지 이동 | [`layouts/post/list.html`](layouts/post/list.html) |
+| 뉴스 목록·페이지 이동 | [`layouts/post/list.html`](layouts/post/list.html) |
 | 디자인·동작 | `assets/scss/`의 기능별 파일, `assets/js/team-navigation.js`, 관련 `layouts/` 파일 |
 | 변경 근거와 검증 기록 | [`_tools/content-audit/`](_tools/content-audit/) |
 
@@ -75,7 +75,7 @@ draft: true
 - 정확한 날짜를 확인했다면 `event_date_precision: day`와 일 단위 `event_date_label`을 사용합니다. `date`와 `publishDate`도 의도한 게시일인지 확인하세요. 미래 게시일이나 `draft: true`인 글은 일반 빌드에 나오지 않습니다.
 - 뉴스에서 PI 이름 앞에는 `Dr.`를 붙이고, Dr. Bummo Ahn은 Group Leader임을 명시합니다.
 - YouTube는 기존 기사처럼 `{{< youtube VIDEO_ID >}}`를 사용할 수 있습니다. 영상 설명과 원문 링크를 함께 남기고 같은 보도를 여러 기사로 중복 등록하지 않습니다.
-- 게시판은 **페이지당 10개**이며 공개 기사가 10개를 넘으면 페이지 이동이 자동 생성됩니다. 새 페이지를 수동으로 만들 필요가 없습니다. 첫 화면에는 최신 3개가 표시됩니다.
+- 뉴스 목록은 기존 **제목·요약 중심의 compact 목록** 스타일을 유지하고 **페이지당 10개**를 표시합니다. 공개 기사가 10개를 넘을 때만 **Previous / 페이지 번호 / Next** 버튼이 자동 생성됩니다. 새 페이지를 수동으로 만들 필요가 없습니다. 첫 화면에는 최신 3개가 표시됩니다.
 
 검증한 보도·졸업·진학 정보의 근거는 [뉴스 검증 기록](_tools/content-audit/news.md)을 참고하세요.
 
@@ -83,15 +83,15 @@ draft: true
 
 논문 한 편은 페이지 번들 한 개로 유지합니다. 제목·저자 순서·연도·DOI를 바꿀 때는 해당 `index.md`, `cite.bib`, 루트 `publications.bib`의 같은 레코드를 함께 확인합니다. 기존 폴더명과 citation key는 불필요하게 바꾸지 않습니다.
 
-- 현재 선정 목록은 저널 **29편**, 학회 **15편**입니다. 이 숫자는 현재 상태이며 새 논문을 검증해 추가할 수 있습니다.
+- 현재 선정 목록은 저널 **28편**, 학회 **15편**입니다. 이 숫자는 현재 상태이며 새 논문을 검증해 추가할 수 있습니다.
 - `publication_types`는 저널 `article-journal`, 학회 `paper-conference`입니다. 번호는 그룹별 최신순으로 자동 표시되므로 직접 입력하지 않습니다.
 - `doi`에는 확인한 DOI 식별자를 넣습니다. 화면에는 DOI 버튼 하나가 표시됩니다. DOI가 없는 레코드는 `url_source`의 공식 Program/Abstract/Proceedings 링크를 유지하며 DOI를 만들지 않습니다. 출처 종류를 지정할 때는 `source_label`을 사용합니다.
-- [소속 기준 제외 목록](_tools/content-audit/researcher-publications.md#subsequent-affiliation-exclusions)의 논문 4편을 개인 연구자의 전체 논문 목록이나 BibTeX에서 다시 넣지 않습니다. 선정 근거와 보류 항목도 같은 기록에 있습니다.
+- [논문 제외 목록](_tools/content-audit/researcher-publications.md#subsequent-affiliation-exclusions)에 기재된 논문을 개인 연구자의 전체 논문 목록이나 BibTeX에서 다시 넣지 않습니다. 선정 근거와 보류 항목도 같은 기록에 있습니다.
 - 논문 제목에 수상 문구를 섞지 않고 기존 수상 메모·표시를 보존합니다. 출처에 없는 권·호·페이지·발행일은 채우지 않습니다.
 
 [`BibTeX import preview`](.github/workflows/import-publications.yml)는 **Actions에서 수동 실행**하는 작업입니다. 임시 폴더에서 변환한 결과를 다운로드 가능한 artifact로 제공하며, 저장소를 수정하거나 커밋·푸시·배포하지 않습니다.
 
-가져오기가 필요하면 Actions의 실행 결과에서 미리보기 파일을 내려받아 기존 논문과 대조합니다. 변환기가 citation key를 폴더명으로 바꾸는 방식이 기존 경로와 다를 수 있으므로 결과 폴더를 그대로 복사하지 않습니다. DOI와 제목으로 기존 논문을 먼저 찾고, 날짜·저자·수상 메모·공식 링크를 검토한 뒤 작업 브랜치에서 필요한 항목만 반영합니다. 제외한 4편이 복구되지 않았는지도 확인한 다음 PR을 만듭니다. 이전 가져오기 방식과 주의점은 [초기 논문 검증 기록](_tools/content-audit/publications.md#import-workflow-note)에 남겨 두었습니다.
+가져오기가 필요하면 Actions의 실행 결과에서 미리보기 파일을 내려받아 기존 논문과 대조합니다. 변환기가 citation key를 폴더명으로 바꾸는 방식이 기존 경로와 다를 수 있으므로 결과 폴더를 그대로 복사하지 않습니다. DOI와 제목으로 기존 논문을 먼저 찾고, 날짜·저자·수상 메모·공식 링크를 검토한 뒤 작업 브랜치에서 필요한 항목만 반영합니다. 제외 목록의 논문이 복구되지 않았는지도 확인한 다음 PR을 만듭니다. 이전 가져오기 방식과 주의점은 [초기 논문 검증 기록](_tools/content-audit/publications.md#import-workflow-note)에 남겨 두었습니다.
 
 ## 이미지와 출처
 
