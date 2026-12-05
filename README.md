@@ -1,48 +1,54 @@
-# [Hugo Research Group Theme](https://github.com/wowchemy/starter-hugo-research-group)
+# KITECH Bio-Robotics Lab
 
-[![Screenshot](preview.png)](https://hugoblox.com/hugo-themes/)
+[Website](https://kitech-biorobotics.github.io/) · [Team](https://kitech-biorobotics.github.io/people/) · [Publications](https://kitech-biorobotics.github.io/publication/) · [News](https://kitech-biorobotics.github.io/post/)
 
-The **Research Group Template** empowers your research group to easily create a beautiful website with a stunning homepage, news, academic publications, events, team profiles, and a contact form.
+[![Build and deploy](https://github.com/kitech-biorobotics/kitech-biorobotics.github.io/actions/workflows/publish.yaml/badge.svg)](https://github.com/kitech-biorobotics/kitech-biorobotics.github.io/actions/workflows/publish.yaml)
 
-️**Trusted by 250,000+ researchers, educators, and students.** Highly customizable via the integrated **no-code, widget-based Wowchemy page builder**, making every site truly personalized ⭐⭐⭐⭐⭐
+Source for the **KITECH Bio-Robotics Lab** website at the Korea Institute of Industrial Technology. Our research spans biomechatronics, wearable robotics, robotic actuation, and human motion sensing and understanding.
 
-[![Get Started](https://img.shields.io/badge/-Get%20started-ff4655?style=for-the-badge)](https://hugoblox.com/hugo-themes/)
-[![Discord](https://img.shields.io/discord/722225264733716590?style=for-the-badge)](https://discord.com/channels/722225264733716590/742892432458252370/742895548159492138)  
-[![Twitter Follow](https://img.shields.io/twitter/follow/GetResearchDev?label=Follow%20on%20Twitter)](https://twitter.com/wowchemy)
+![AirKnee testing in the lab](assets/media/airknee-news-hero.png)
 
-Easily write technical content with plain text Markdown, LaTeX math, diagrams, RMarkdown, or Jupyter, and import publications from BibTeX.
+*Edited frame from [SBS 8 News, September 9, 2025](https://news.sbs.co.kr/news/endPage.do?news_id=N1008250207). [Image provenance](_tools/content-audit/hero.md).*
 
-[Check out the latest demo](https://research-group.netlify.app/) of what you'll get in less than 60 seconds, or [view the showcase](https://hugoblox.com/creators/).
+## Updating the website
 
-The integrated [**Wowchemy**](https://hugoblox.com) website builder and CMS makes it easy to create a beautiful website for free. Edit your site in the CMS (or your favorite editor), generate it with [Hugo](https://github.com/gohugoio/hugo), and deploy with GitHub or Netlify. Customize anything on your site with widgets, light/dark themes, and language packs.
+See the [한국어 편집 안내](CONTRIBUTING.md) for member, publication, and news examples, and the [content conventions](_tools/content-guide.md) for the lab's editorial rules.
 
-- 👉 [**Get Started**](https://hugoblox.com/hugo-themes/)
-- 📚 [View the **documentation**](https://docs.hugoblox.com/)
-- 💬 [Chat with the **Wowchemy research community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- ⬇️ **Automatically import citations from BibTeX** with the [Hugo Academic CLI](https://github.com/GetRD/academic-file-converter)
-- 🐦 Share your new site with the community: [@wowchemy](https://twitter.com/wowchemy) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithWowchemy](https://twitter.com/search?q=%23MadeWithWowchemy&src=typed_query)
-- 🗳 [Take the survey and help us improve #OpenSource](https://forms.gle/NioD9VhUg7PNmdCAA)
-- 🚀 [Contribute improvements](https://github.com/HugoBlox/hugo-blox-builder/blob/main/CONTRIBUTING.md) or [suggest improvements](https://github.com/HugoBlox/hugo-blox-builder/issues)
-- ⬆️ **Updating?** View the [Update Guide](https://docs.hugoblox.com/hugo-tutorials/update/) and [Release Notes](https://github.com/HugoBlox/hugo-blox-builder/releases)
+| What to update | Source |
+| --- | --- |
+| Homepage introduction and latest news block | [`content/_index.md`](content/_index.md) |
+| Member profiles and admission order | [`content/authors/`](content/authors/) |
+| Team sections | [`content/people/index.md`](content/people/index.md) |
+| Publications and citation exports | [`content/publication/`](content/publication/) and [`publications.bib`](publications.bib) |
+| News stories | [`content/post/`](content/post/) |
+| Navigation | [`config/_default/menus.yaml`](config/_default/menus.yaml) |
+| Site appearance and custom layouts | [`assets/scss/`](assets/scss/) and [`layouts/`](layouts/) |
+| Content sources and verification notes | [`_tools/content-audit/`](_tools/content-audit/) |
 
-## We ask you, humbly, to support this open source movement
+## Local preview
 
-Today we ask you to defend the open source independence of the Wowchemy website builder and themes 🐧
+Install **Hugo Extended 0.135.0** (matching CI), **Go**, and Git. Hugo resolves the theme modules from `go.mod` and `go.sum`.
 
-We're an open source movement that depends on your support to stay online and thriving, but 99.9% of our creators don't give; they simply look the other way.
+```sh
+git clone https://github.com/kitech-biorobotics/kitech-biorobotics.github.io.git
+cd kitech-biorobotics.github.io
+hugo server
+```
 
-### [❤️ Click here to become a GitHub Sponsor, unlocking awesome perks such as _exclusive academic templates and widgets_](https://github.com/sponsors/gcushen)
+Open the local address printed by Hugo. To check the production build:
 
-## Demo credits
+```sh
+hugo --minify --printPathWarnings
+```
 
-Please replace the demo images with your own.
+Generated output in `public/` and `resources/` is ignored by Git.
 
-- [Female scientist](https://unsplash.com/photos/uVnRa6mOLOM)
-- [2 Coders](https://unsplash.com/photos/kwzWjTnDPLk)
-- [Cafe](https://unsplash.com/photos/RnDGGnMEOao)
-- Blog posts
-  - https://unsplash.com/photos/AndE50aaHn4
-  - https://unsplash.com/photos/OYzbqk2y26c
-- Avatars
-  - https://unsplash.com/photos/5yENNRbbat4
-  - https://unsplash.com/photos/WNoLnJo7tS8
+## Publishing
+
+Changes are made on a branch and reviewed in a pull request. [GitHub Actions](.github/workflows/publish.yaml) builds pull requests and deploys `main` to GitHub Pages after merge.
+
+The [BibTeX import preview](.github/workflows/import-publications.yml) runs manually and provides converted files as a downloadable artifact. It does not commit or publish them. Review the generated filenames and metadata before updating existing publication bundles, and keep `publications.bib` in sync with their citation files.
+
+## Credits
+
+Built with [Hugo](https://gohugo.io/) and the [Hugo Blox Research Group starter](https://github.com/wowchemy/starter-hugo-research-group). The original [MIT license](LICENSE.md) is preserved. Research photographs and media retain their individual source credits.
