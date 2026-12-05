@@ -1,0 +1,46 @@
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $imageConfig := $block.content.image }}
+
+<div class="lab-hero">
+  <div class="lab-hero__intro">
+    {{ with $block.content.title }}
+      <h1 class="lab-hero__title">{{ . | markdownify }}</h1>
+    {{ end }}
+    {{ with $block.content.text }}
+      <div class="lab-hero__lead">{{ . | $page.RenderString }}</div>
+    {{ end }}
+  </div>
+
+  {{ with resources.Get (path.Join "media" $imageConfig.filename) }}
+    {{ $image := . }}
+    {{ $displayImage := $image.Resize (printf "%dx webp q85" (math.Min 800 $image.Width | int)) }}
+    {{ $srcset := slice }}
+    {{ range slice 480 800 1200 }}
+      {{ if lt . $image.Width }}
+        {{ $variant := $image.Resize (printf "%dx webp q85" .) }}
+        {{ $srcset = $srcset | append (printf "%s %dw" $variant.RelPermalink $variant.Width) }}
+      {{ end }}
+    {{ end }}
+    {{ $largest := $image.Resize (printf "%dx webp q85" (math.Min 1600 $image.Width | int)) }}
+    {{ $srcset = $srcset | append (printf "%s %dw" $largest.RelPermalink $largest.Width) }}
+    <figure class="lab-hero__figure">
+      <img
+        src="{{ $displayImage.RelPermalink }}"
+        srcset="{{ delimit $srcset ", " }}"
+        sizes="(min-width: 1200px) 620px, (min-width: 992px) 510px, (min-width: 768px) 690px, calc(100vw - 30px)"
+        width="{{ $displayImage.Width }}"
+        height="{{ $displayImage.Height }}"
+        alt="{{ $imageConfig.alt }}"
+        fetchpriority="high"
+        decoding="async"
+      >
+      <figcaption class="lab-hero__caption">
+        <span>{{ $imageConfig.caption }}</span>
+        <a href="{{ $imageConfig.source_url }}">{{ $imageConfig.source_label }}</a>
+      </figcaption>
+    </figure>
+  {{ else }}
+    {{ errorf "The lab hero image %q is missing from assets/media/." $imageConfig.filename }}
+  {{ end }}
+</div>

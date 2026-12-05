@@ -3,5 +3,6 @@
 
 # Hugo
 /resources/
+/.hugo_build.lock
 public/
 assets/jsconfig.json

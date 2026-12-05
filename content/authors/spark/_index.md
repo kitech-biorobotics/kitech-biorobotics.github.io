@@ -1,6 +1,8 @@
 ---
 title: Seungtae Park
-role: Graduate Student<br>(PhD program)
+first_name: Seungtae
+last_name: Park
+role: PhD student (since Sep. 2025)
 
 user_groups:
 - Graduate Students
@@ -13,3 +15,5 @@ interests:
 - Biomechatronics
 - Human Motion Analysis
 ---
+
+Seungtae Park completed his master's degree in August 2025 and entered the PhD program in September 2025.

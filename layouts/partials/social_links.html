@@ -1,0 +1,12 @@
+{{/* Accessible author links shared by Team cards and author bylines. */}}
+<ul class="network-icon">
+  {{ range .Params.social }}
+    {{ $social := partial "functions/get_social_link" . }}
+    <li>
+      <a href="{{ $social.link | safeURL }}" {{ $social.target | safeHTMLAttr }} aria-label="{{ $social.aria_label }}"{{ with $social.tooltip }} title="{{ . }}"{{ end }}>
+        <i class="{{ $social.icon_pack }} {{ $social.pack_prefix }}-{{ $social.icon }}" aria-hidden="true"></i>
+        {{ if eq $social.icon "google-scholar" }}<span class="scholar-link-label">Scholar</span>{{ end }}
+      </a>
+    </li>
+  {{ end }}
+</ul>

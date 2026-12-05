@@ -24,17 +24,15 @@ email: skwon@kitech.re.kr
 bio: Researcher working on biomechatronics, wearable robotics, and biosignal-driven human–robot interaction.
 
 social:
+  - icon: globe
+    label: "Suncheol Kwon's website"
+    icon_pack: fas
+    link: https://suncheolkwon.github.io/
   - icon: envelope
+    label: "Email Suncheol Kwon"
     icon_pack: fas
     link: mailto:skwon@kitech.re.kr
 
-  - icon: google-scholar
-    icon_pack: ai
-    link: https://scholar.google.com/
-
-  - icon: github
-    icon_pack: fab
-    link: https://github.com/
 
 user_groups:
   - Principal Investigators

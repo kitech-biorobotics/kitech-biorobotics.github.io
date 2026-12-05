@@ -4,16 +4,18 @@ date: 2022-10-24
 type: landing
 
 sections:
-  - block: hero
+  - block: lab-hero
     content:
       title: |
         KITECH
         Bio-Robotics Lab
       image:
-        filename: welcome.jpg
+        filename: airknee-news-hero.png
+        alt: Researchers evaluate an AirKnee knee exoskeleton in the lab’s motion-capture space.
+        caption: AirKnee testing in the lab
+        source_label: Edited frame · SBS 8 News, Sep 2025
+        source_url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008250207
       text: |
-        <br>
-
         The **KITECH Bio-Robotics Lab** advances research in biomechatronics and wearable robotics for human assistance, including advanced robotic actuator technologies and data-driven human motion sensing and understanding.
 
   - block: collection

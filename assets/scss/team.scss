@@ -1,0 +1,56 @@
+/* Team sections use the theme's people block and Bootstrap navigation. */
+.network-icon .scholar-link-label {
+  font-size: 0.7rem;
+  vertical-align: middle;
+}
+
+.team-section {
+  padding-block: 3rem;
+  scroll-margin-top: 5rem;
+
+  .people-person {
+    margin-bottom: 1.5rem;
+  }
+
+  .portrait-title {
+    overflow-wrap: anywhere;
+  }
+
+  .team-avatar-link {
+    display: block;
+    text-decoration: none;
+
+    .avatar {
+      display: block;
+    }
+
+    .avatar-placeholder {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      height: auto;
+      margin-inline: auto;
+      background: #e8edf1;
+      color: #405366;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+  }
+
+  // The theme's `default true` treats show_interests: false as unset.
+  .people-interests {
+    display: none;
+  }
+}
+
+.dark .team-section .avatar-placeholder {
+  background: #354452;
+  color: #edf1f5;
+}
+
+@media (max-width: 575px) {
+  .team-section {
+    padding-block: 2rem;
+  }
+}

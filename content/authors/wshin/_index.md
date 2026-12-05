@@ -15,8 +15,6 @@ organizations:
   - name: Korea Institute of Industrial Technology (KITECH)
     url: https://www.kitech.re.kr
 
-email: example@email.com
-
 bio: Researcher working on robotic actuation systems, biomechatronics, and wearable robotic technologies.
 
 interests:
@@ -26,30 +24,15 @@ interests:
   - Robot Control Systems
   - Manufacturing Technologies
 
-education:
-  courses:
-    - course: PhD in Mechanical Engineering
-      institution: KAIST
-      year: XXXX
-    - course: MS in Mechanical Engineering
-      institution: KAIST
-      year: XXXX
-    - course: BS in Mechanical Engineering
-      institution: XXXX
-      year: XXXX
-
 social:
-  - icon: envelope
+  - icon: globe
+    label: "Wonseok Shin's website"
     icon_pack: fas
-    link: mailto:example@email.com
-
+    link: https://sites.google.com/view/wonseok-shin/
   - icon: google-scholar
+    label: "Wonseok Shin on Google Scholar"
     icon_pack: ai
-    link: https://scholar.google.com/
-
-  - icon: github
-    icon_pack: fab
-    link: https://github.com/
+    link: https://scholar.google.com/citations?user=Img3mesAAAAJ
 
 user_groups:
   - Principal Investigators
@@ -106,5 +89,3 @@ Representative publications include works on robotic actuation, wearable robotic
 
 KITECH Bio-Robotics Lab  
 Korea Institute of Industrial Technology
-
-Email: example@email.com

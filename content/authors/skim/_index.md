@@ -1,5 +1,7 @@
 ---
 title: Siwoo Kim
+first_name: Siwoo
+last_name: Kim
 role: Graduate Student<br>(Master program)
 
 user_groups:

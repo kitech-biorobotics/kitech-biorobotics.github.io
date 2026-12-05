@@ -1,5 +1,7 @@
 ---
 title: Yoonhyuk Jang
+first_name: Yoonhyuk
+last_name: Jang
 role: Graduate Student<br>(Master program)
 
 user_groups:

@@ -5,8 +5,24 @@
 
 main:
   - name: Team
+    identifier: team
     url: /people/
     weight: 10
+
+  - name: PI
+    parent: team
+    url: /people/#principal-investigators
+    weight: 11
+
+  - name: Researchers and students
+    parent: team
+    url: /people/#researchers-students
+    weight: 12
+
+  - name: Alumni
+    parent: team
+    url: /people/#alumni
+    weight: 13
 
   - name: Research
     url: /project/
