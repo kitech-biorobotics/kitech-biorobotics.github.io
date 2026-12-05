@@ -1,0 +1,79 @@
+.lab-media {
+  --media-border: #dfe5eb;
+  --media-muted: #5b6774;
+  padding-block: 2rem;
+
+  &__intro {
+    margin-bottom: 1.35rem;
+    h1 { margin: 0 0 .5rem; }
+    p { margin: 0; color: var(--media-muted); }
+  }
+
+  a:focus-visible {
+    outline: 3px solid #175c90;
+    outline-offset: 3px;
+  }
+}
+
+.lab-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.lab-media-card {
+  min-width: 0;
+  border: 1px solid var(--media-border);
+  border-radius: .25rem;
+
+  &__video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #101820;
+
+    iframe { display: block; width: 100%; height: 100%; border: 0; }
+  }
+
+  &__body { padding: 1rem; min-width: 0; }
+  &__report {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    aspect-ratio: 16 / 9;
+    padding: 1rem;
+    background: #edf3f7;
+    color: #175c90;
+    text-align: center;
+  }
+  &__meta { margin: 0 0 .45rem; color: var(--media-muted); font-size: .875rem; }
+  &__title { margin: 0 0 .55rem; font-size: 1.1rem; line-height: 1.45; overflow-wrap: anywhere; }
+  &__title a { color: inherit; }
+  &__description { margin: 0 0 .65rem; font-size: .95rem; line-height: 1.6; }
+  &__links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; font-size: .875rem; }
+  &__links a { display: inline-flex; align-items: center; min-height: 44px; }
+  &__related { margin: .4rem 0 0; font-size: .875rem; }
+  &__related a { display: inline-block; padding-block: .3rem; }
+
+  &--featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    border-color: #86b4d2;
+  }
+}
+
+.dark .lab-media {
+  --media-border: #435061;
+  --media-muted: #bdc8d4;
+
+  .lab-media-card__report { background: #283442; color: #84bdec; }
+}
+
+@media (max-width: 767px) {
+  .lab-media { padding-block: 1.5rem; }
+  .lab-media-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .lab-media-card--featured { display: block; }
+}

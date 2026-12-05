@@ -11,6 +11,15 @@ summary: "September 2025 — SBS 8 News featured AirKNEE, our lightweight wearab
 
 tags:
 - Media
+url: "/post/202509-media-feature/"
+media_title: "더 가볍고 편하게…'초경량' 무릎 보조 로봇"
+outlet: "SBS 8뉴스"
+youtube_id: "QjHcJfI7Cik"
+source_url: "https://news.sbs.co.kr/news/endPage.do?news_id=N1008250207"
+related_url: "https://www.youtube.com/watch?v=ULhnd7TFMag"
+related_label: "YTN 사이언스의 같은 연구 보도"
+featured: true
+media_description: "초경량 무릎 보조 로봇 AirKnee를 소개한 SBS 지상파 뉴스 보도입니다."
 ---
 
 **September 9, 2025**

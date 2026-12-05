@@ -48,5 +48,10 @@ main:
     weight: 40
 
   - name: Patents
+    parent: publications
     url: /patent/
+    weight: 33
+
+  - name: Media
+    url: /media/
     weight: 35
