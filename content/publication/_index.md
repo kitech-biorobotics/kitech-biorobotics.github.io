@@ -19,7 +19,7 @@ sections:
 
   - block: collection
     content:
-      title: Peer-reviewed International Conference Proceedings
+      title: International Conference Publications
       text: ""
       count: 0
       order: desc
