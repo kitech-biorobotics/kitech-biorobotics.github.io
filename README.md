@@ -1,6 +1,6 @@
 # KITECH Bio-Robotics Lab
 
-[Website](https://kitech-biorobotics.github.io/) · [Team](https://kitech-biorobotics.github.io/people/) · [Publications](https://kitech-biorobotics.github.io/publication/) · [Patents](https://kitech-biorobotics.github.io/patent/) · [News](https://kitech-biorobotics.github.io/post/)
+[Website](https://kitech-biorobotics.github.io/) · [Team](https://kitech-biorobotics.github.io/people/) · [Publications](https://kitech-biorobotics.github.io/publication/) · [Patents](https://kitech-biorobotics.github.io/patent/) · [News](https://kitech-biorobotics.github.io/post/) · [Media](https://kitech-biorobotics.github.io/media/)
 
 [![Build and deploy](https://github.com/kitech-biorobotics/kitech-biorobotics.github.io/actions/workflows/publish.yaml/badge.svg)](https://github.com/kitech-biorobotics/kitech-biorobotics.github.io/actions/workflows/publish.yaml)
 
@@ -12,7 +12,7 @@ Source for the **KITECH Bio-Robotics Lab** website at the Korea Institute of Ind
 
 ## Updating the website
 
-See the [한국어 편집 안내](CONTRIBUTING.md) for member, publication, and news examples, and the [content conventions](_tools/content-guide.md) for the lab's editorial rules.
+See the [한국어 편집 안내](CONTRIBUTING.md) for member, publication, news, and media guidance, and the [content conventions](_tools/content-guide.md) for the lab's editorial rules. News covers internal lab milestones; Media collects distinct external coverage since 2022. Patents remains available under the Publications menu.
 
 | What to update | Source |
 | --- | --- |
@@ -21,7 +21,8 @@ See the [한국어 편집 안내](CONTRIBUTING.md) for member, publication, and 
 | Team sections | [`content/people/index.md`](content/people/index.md) |
 | Publications and citation exports | [`content/publication/`](content/publication/) and [`publications.bib`](publications.bib) |
 | Patent titles, registration numbers, and record links | [`data/patents.json`](data/patents.json) |
-| News stories | [`content/post/`](content/post/) |
+| Internal lab news | [`content/post/`](content/post/) |
+| External media coverage since 2022 | [`content/media/`](content/media/) |
 | Navigation | [`config/_default/menus.yaml`](config/_default/menus.yaml) |
 | Site appearance and custom layouts | [`assets/scss/`](assets/scss/) and [`layouts/`](layouts/) |
 | Content sources and verification notes | [`_tools/content-audit/`](_tools/content-audit/) |

@@ -1,0 +1,50 @@
+{{ define "main" }}
+  {{ $coverage := sort .RegularPages "Params.event_date" "desc" }}
+  {{ $stories := slice }}
+  {{ range where $coverage "Params.featured" true }}{{ $stories = $stories | append . }}{{ end }}
+  {{ range where $coverage "Params.featured" "ne" true }}{{ $stories = $stories | append . }}{{ end }}
+
+  <main class="universal-wrapper lab-media" aria-labelledby="media-heading">
+    <header class="lab-media__intro">
+      <h1 id="media-heading">{{ .Title }}</h1>
+      {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+    </header>
+
+    <div class="lab-media-grid">
+      {{ range $stories }}
+        {{ $story := . }}
+        {{ $mediaTitle := .Params.media_title | default .Title }}
+        <article class="lab-media-card{{ if .Params.featured }} lab-media-card--featured{{ end }}">
+          {{ with .Params.youtube_id }}
+            <div class="lab-media-card__video">
+              <iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="{{ $story.Params.outlet }}: {{ $mediaTitle }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+          {{ else }}
+            {{ with .Params.source_url }}
+              <a class="lab-media-card__report" href="{{ . }}" target="_blank" rel="noopener" aria-label="Read the original report: {{ $mediaTitle }}">
+                <span lang="ko">{{ $story.Params.outlet }}</span>
+                <span>Read the original report</span>
+              </a>
+            {{ end }}
+          {{ end }}
+          <div class="lab-media-card__body">
+            <p class="lab-media-card__meta">
+              <span lang="ko">{{ .Params.outlet }}</span>
+              <span aria-hidden="true"> · </span>
+              <time datetime="{{ .Params.event_date }}">{{ time.Format "2006.01.02" .Params.event_date }}</time>
+            </p>
+            <h2 class="lab-media-card__title" lang="ko"><a href="{{ .RelPermalink }}">{{ $mediaTitle }}</a></h2>
+            {{ with .Params.media_description }}<p class="lab-media-card__description" lang="ko">{{ . }}</p>{{ end }}
+            <div class="lab-media-card__links">
+              {{ with .Params.source_url }}<a href="{{ . }}" target="_blank" rel="noopener">Original report</a>{{ end }}
+              {{ with .Params.youtube_id }}<a href="https://www.youtube.com/watch?v={{ . }}" target="_blank" rel="noopener">Watch on YouTube</a>{{ end }}
+            </div>
+            {{ with .Params.related_url }}
+              <p class="lab-media-card__related"><a href="{{ . }}" target="_blank" rel="noopener" lang="ko">{{ $story.Params.related_label }}</a></p>
+            {{ end }}
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </main>
+{{ end }}
