@@ -11,7 +11,7 @@ The owner subsequently excluded the following four journal papers because they d
 - `2013-kim-local-property-characterization-of-prostate-glands-using-inhomogeneous-modeling-based`
 - `2023-park-stiffness-switchable-hydrostatic-transmission-toward-safe-physical-humanrobot-interaction`
 
-The current collection is **43 publications: 29 journal articles and 14 conference publications**, with 41 DOI links and two official program/abstract links. Citation and duplicate Source Document buttons are hidden in publication views. The import counts and mappings below document the original 47-record import, before these exclusions.
+After these exclusions, the collection contained **43 publications: 29 journal articles and 14 conference publications**. The subsequent [CV review](ahn-cv-update.md) added one verified ASPE conference publication, bringing the current collection to **44 publications: 29 journal articles and 15 conference publications**, with 41 DOI links and three official program/abstract/proceedings links. Citation and duplicate Source Document buttons are hidden in publication views. The import counts and mappings below document the original 47-record import, before these exclusions and the CV review.
 
 ## Final union
 

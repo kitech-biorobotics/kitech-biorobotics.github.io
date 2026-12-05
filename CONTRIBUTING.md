@@ -11,6 +11,7 @@
 | Team 영역·그룹 구성 | [`content/people/index.md`](content/people/index.md) |
 | 멤버 이름·역할·이력·사진·소셜 링크 | `content/authors/<이름-slug>/_index.md`, 같은 폴더의 `avatar.*` |
 | 논문 서지정보 | `content/publication/<논문-slug>/index.md`, `cite.bib`, [`publications.bib`](publications.bib) |
+| 특허 등록정보·명칭·상세 링크 | [`data/patents.json`](data/patents.json), [`content/patent/_index.md`](content/patent/_index.md) |
 | 논문 목록 구성·버튼 | [`content/publication/_index.md`](content/publication/_index.md), `layouts/partials/views/publication-citation.html`, `layouts/partials/publications/links.html` |
 | 뉴스 기사 | `content/post/<기사-slug>/index.md` |
 | 뉴스 게시판·페이지 이동 | [`layouts/post/list.html`](layouts/post/list.html) |
@@ -82,9 +83,9 @@ draft: true
 
 논문 한 편은 페이지 번들 한 개로 유지합니다. 제목·저자 순서·연도·DOI를 바꿀 때는 해당 `index.md`, `cite.bib`, 루트 `publications.bib`의 같은 레코드를 함께 확인합니다. 기존 폴더명과 citation key는 불필요하게 바꾸지 않습니다.
 
-- 현재 선정 목록은 저널 **29편**, 학회 **14편**입니다. 이 숫자는 현재 상태이며 새 논문을 검증해 추가할 수 있습니다.
+- 현재 선정 목록은 저널 **29편**, 학회 **15편**입니다. 이 숫자는 현재 상태이며 새 논문을 검증해 추가할 수 있습니다.
 - `publication_types`는 저널 `article-journal`, 학회 `paper-conference`입니다. 번호는 그룹별 최신순으로 자동 표시되므로 직접 입력하지 않습니다.
-- `doi`에는 확인한 DOI 식별자를 넣습니다. 화면에는 DOI 버튼 하나가 표시됩니다. DOI가 없는 두 레코드는 `url_source`의 공식 Program/Abstract 링크를 유지하며 DOI를 만들지 않습니다.
+- `doi`에는 확인한 DOI 식별자를 넣습니다. 화면에는 DOI 버튼 하나가 표시됩니다. DOI가 없는 레코드는 `url_source`의 공식 Program/Abstract/Proceedings 링크를 유지하며 DOI를 만들지 않습니다. 출처 종류를 지정할 때는 `source_label`을 사용합니다.
 - [소속 기준 제외 목록](_tools/content-audit/researcher-publications.md#subsequent-affiliation-exclusions)의 논문 4편을 개인 연구자의 전체 논문 목록이나 BibTeX에서 다시 넣지 않습니다. 선정 근거와 보류 항목도 같은 기록에 있습니다.
 - 논문 제목에 수상 문구를 섞지 않고 기존 수상 메모·표시를 보존합니다. 출처에 없는 권·호·페이지·발행일은 채우지 않습니다.
 
