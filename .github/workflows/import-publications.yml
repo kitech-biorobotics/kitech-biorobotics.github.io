@@ -1,40 +1,70 @@
-# Hugo Blox GitHub Action to convert Bibtex publications to Markdown-based webpages
-name: Import Publications From Bibtex
+# Generate review copies without changing the curated publication pages.
+name: Preview BibTeX publication import
 
-# Require permission to create a PR
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
-# Run explicitly: automatic re-import would overwrite curated dates and award notes.
+# Run manually, inspect the artifact, then edit the canonical files in a pull request.
 on:
   workflow_dispatch:
 
 jobs:
-  hugoblox:
-    if: github.repository_owner != 'HugoBlox'
+  preview:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the repo
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install dependencies
+      - name: Install Academic 0.10.0
+        run: python -m pip install academic==0.10.0
+      - name: Generate preview copies in a temporary directory
+        id: preview
+        shell: bash
         run: |
-          python -m pip install --upgrade pip
-          pip install academic==0.10.0
-      - name: Run Academic (Bibtex To Markdown Converter)
-        # Check `.bib` file exists for case when action runs on `.bib` deletion
-        # Note GH only provides hashFiles func in `steps.if` context, not `jobs.if` context
-        if: ${{ hashFiles('publications.bib') != '' }}
-        run: academic import publications.bib content/publication/ --compact
-        
-      - name: Commit and push imported publications
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/publication
-          git diff --cached --quiet || git commit -m "content: import publications from BibTeX"
-          git push
+          test -s publications.bib
+          publication_preview_dir=$(mktemp -d "${RUNNER_TEMP}/publication-import-preview.XXXXXX")
+          academic import publications.bib "$publication_preview_dir/publications" --compact
+          python - "$publication_preview_dir/publications" <<'PY'
+          from pathlib import Path
+          import sys
+
+          previews = list(Path(sys.argv[1]).glob("*/index.md"))
+          if not previews:
+              raise SystemExit("The importer did not generate any publication previews.")
+          print(f"Generated {len(previews)} publication previews for review.")
+          PY
+          cat > "$publication_preview_dir/README.md" <<'EOF'
+          # Publication import preview
+
+          These files were generated from `publications.bib` using Academic 0.10.0.
+          This workflow does not change, commit, or push repository files.
+
+          1. Inspect the files in `publications/` and match each item to the existing
+             `content/publication/` record by DOI or title.
+          2. Make any intended edits to the canonical record manually, preserving
+             verified dates, author names, links, and award notes.
+          3. Build the site and submit the changes in a pull request.
+
+          Do not copy this directory into `content/publication/` wholesale. The
+          importer's generated folder names can differ from the existing names,
+          creating duplicate pages for the same publication.
+          EOF
+          echo "directory=$publication_preview_dir" >> "$GITHUB_OUTPUT"
+          cat >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          Publication previews are available in the **publication-import-preview** artifact.
+          Read its `README.md`, compare the DOI or title with the canonical record,
+          and make any intended changes manually in a pull request. No repository
+          files were changed or committed by this workflow.
+          EOF
+      - name: Upload preview files for manual review
+        uses: actions/upload-artifact@v4
+        with:
+          name: publication-import-preview
+          path: ${{ steps.preview.outputs.directory }}
+          if-no-files-found: error
+          retention-days: 14

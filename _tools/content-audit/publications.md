@@ -62,7 +62,9 @@ Scope: source `date` on or after 2022-01-01, category `manuscripts` or `conferen
 
 ## Import workflow note
 
-The existing automatic Academic import workflow can regenerate these files and discard hand-maintained metadata. The previous bibliography contained a `day` field for the 2023 JNER paper while its generated page used day 01. Root was advised to make that import an explicit maintenance action so exact dates, missing-author handling, and award presentation are not silently overwritten.
+The former automatic Academic import workflow was changed to a manual action during the initial publication update. Repository cleanup subsequently replaced direct commits with a read-only import preview artifact. Its generated folders must be matched to existing records before use: the converter's slug normalization differs from three existing page paths and can otherwise create duplicate papers. It no longer writes to the site's source tree.
+
+The initial import also found a `day` field for the 2023 JNER paper while its generated page used day 01. Preserve curated dates, missing-author handling, and award presentation when reviewing generated metadata.
 
 ## Follow-up direct links
 

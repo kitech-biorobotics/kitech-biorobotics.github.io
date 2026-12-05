@@ -8,7 +8,7 @@ Updated 2026-12-05. Scope: `content/post/**`. No repository commits were created
 - For events supplied only as a month, the first day is an internal sorting/publication value, **not an asserted event day**. These posts use `event_date_label`, `show_date: false`, a month in the summary, and a month-only line in the body. They must not display the internal first-day value as the actual event date.
 - Month-only events: Dong-woo Nam PhD (February 2024), UR award (July 2025), Seungtae Park master's completion (August 2025), his PhD enrollment (September 2025), Ji-hoon Kang master's completion (February 2026), AirX Robotics establishment (December 2026).
 - The former Ji-hoon Kang placeholder used February 15; that unsupported day has been removed from visible content.
-- The existing `202603-student-joined` entry contains the sample name `qwer Kim`; it is now a draft until a real student/event is supplied.
+- The former `202603-student-joined` entry was a sample draft, not a verified event. It was removed during repository cleanup; news examples now live in `CONTRIBUTING.md` instead of the content tree.
 
 ## User-provided milestones
 
