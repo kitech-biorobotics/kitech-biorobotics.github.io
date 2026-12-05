@@ -28,8 +28,71 @@ h1 {
   font-size: 2rem;
 }
 
-.home-section {
-  padding-block: 3rem;
+.home-section,
+.home-section:first-of-type {
+  padding-block: 2rem;
+}
+
+.home-section .section-heading.mb-3 {
+  margin-bottom: .75rem !important;
+}
+
+.media.stream-item:not(:last-child) {
+  margin-bottom: 1.35rem;
+}
+
+/* Trim stacked margins without changing text size, line height, or link targets. */
+#profile-page.pt-5 {
+  padding-top: 2rem !important;
+}
+
+#profile-page #profile {
+  padding-block: 20px;
+}
+
+.article-style {
+  > p,
+  > ul,
+  > ol {
+    margin-bottom: .75rem;
+  }
+
+  > h2 {
+    margin-top: .75rem;
+    margin-bottom: .375rem;
+  }
+
+  > h3 {
+    margin-top: 1.1rem;
+    margin-bottom: .375rem;
+  }
+
+  > p:last-child {
+    margin-bottom: 0;
+  }
+
+  img,
+  video,
+  figure {
+    margin-block: 1.5rem;
+  }
+
+  figure img {
+    margin-block: 0;
+  }
+}
+
+.content-widget-hr {
+  margin-top: .85rem;
+  padding-top: .85rem;
+}
+
+.article-widget {
+  padding-top: .85rem;
+}
+
+.site-footer {
+  margin-top: 2.75rem;
 }
 
 #navbar-main {
@@ -76,7 +139,8 @@ h1 {
     --lab-page-gutter: 16px;
   }
 
-  .home-section {
-    padding-block: 2rem;
+  .home-section,
+  .home-section:first-of-type {
+    padding-block: 1.5rem;
   }
 }

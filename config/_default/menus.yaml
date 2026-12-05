@@ -29,8 +29,19 @@ main:
     weight: 20
 
   - name: Publications
+    identifier: publications
     url: /publication/
     weight: 30
+
+  - name: International Journals
+    parent: publications
+    url: /publication/#international-journals
+    weight: 31
+
+  - name: International Conferences
+    parent: publications
+    url: /publication/#international-conferences
+    weight: 32
 
   - name: News
     url: /post/

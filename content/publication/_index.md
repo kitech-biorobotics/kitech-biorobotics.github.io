@@ -4,6 +4,7 @@ type: landing
 
 sections:
   - block: collection
+    id: international-journals
     content:
       title: International Journal Articles
       text: ""
@@ -16,8 +17,10 @@ sections:
     design:
       view: publication-citation
       columns: "1"
+      css_class: publication-section
 
   - block: collection
+    id: international-conferences
     content:
       title: International Conference Publications
       text: ""
@@ -30,4 +33,5 @@ sections:
     design:
       view: publication-citation
       columns: "1"
+      css_class: publication-section
 ---

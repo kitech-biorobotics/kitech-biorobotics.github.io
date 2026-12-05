@@ -23,7 +23,7 @@ One record was added: **Eye Trauma Module Systems (Eye Motion and Pupil Contract
 
 ## Patents
 
-The new patent collection contains **13 grants: 11 Korean and two US**, representing 11 patent families. The source links and family IDs are stored in [`data/patents.json`](../../data/patents.json). All included grants were checked against the original grant PDFs and identify KITECH as assignee. Earlier KAIST/KIMM-owned patents are outside this lab collection, regardless of their grant year.
+At completion of this CV review, the patent collection contained **13 grants: 11 Korean and two US**, representing 11 patent families. The source links and family IDs are stored in [`data/patents.json`](../../data/patents.json). These 13 grants were checked against the original grant PDFs and identify KITECH as assignee. Earlier KAIST/KIMM-owned patents were excluded from this CV-based selection, regardless of their grant year. [Subsequent owner-requested personal records](personal-patent-additions.md) increased the collection to 15 records and document their separate verification scope.
 
 - The truncated deep-learning application number was resolved to **10-2020-0012417**, subsequently granted as [KR 10-2299424](https://patents.google.com/patent/KR102299424B1/ko).
 - [KR 10-1964144](https://patents.google.com/patent/KR101964144B1/ko) is the diabetic-foot diagnostic patent. The cervical-brace entry is [KR 10-1633910](https://patents.google.com/patent/KR101633910B1/ko), established through PCT/KR2016/002289 and its priority family.

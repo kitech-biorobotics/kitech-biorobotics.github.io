@@ -1,9 +1,13 @@
 /* Keep the theme's citation typography, with a compact hanging number. */
+.publication-section {
+  scroll-margin-top: 5rem;
+}
+
 .publication-citation {
   display: grid;
   grid-template-columns: 2ch minmax(0, 1fr);
   column-gap: 0.75rem;
-  margin-bottom: 1rem;
+  margin-bottom: .7rem;
 }
 
 .publication-number {
@@ -17,6 +21,6 @@
 }
 
 .publication-links {
-  margin-top: 0.4rem;
+  margin-top: 0.25rem;
   margin-bottom: 0;
 }
