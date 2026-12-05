@@ -2,6 +2,8 @@
 title: Seungtae Park
 first_name: Seungtae
 last_name: Park
+# Admission order confirmed by the lab; not an enrollment year.
+enrollment_order: 1
 role: PhD student (since Sep. 2025)
 
 user_groups:

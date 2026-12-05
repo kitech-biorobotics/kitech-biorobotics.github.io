@@ -2,10 +2,10 @@
 date: '2022-12-01'
 title: Underwater gripping control with waterproof glove for robot hand
 authors:
-- Myoung‐Su Choi
+- Myoung-Su Choi
 - Dongwoo Nam
 - Bureum Jun
-- Ji‐Hun Bae
+- Ji-Hun Bae
 - Bummo Ahn
 publication_types:
 - article-journal

@@ -32,7 +32,24 @@
     {{ $sort_by = partial "blox-core/functions/get_sort_by_parameter" $sort_by }}
     {{ $sort_ascending := $block.content.sort_ascending | default true }}
     {{ $sort_order := cond $sort_ascending "asc" "desc" }}
-    {{ $query = sort $query $sort_by $sort_order }}
+    {{ if eq $sort_by "Params.enrollment_order" }}
+      {{/* A confirmed admission sequence is not a calendar year. Unknowns follow in stable name order. */}}
+      {{ $ranked := slice }}
+      {{ range $query }}
+        {{ $key := printf "1-%s-%s" (lower (.Params.last_name | default .Title)) (lower .Title) }}
+        {{ if and (isset .Params "enrollment_order") (ne .Params.enrollment_order nil) }}
+          {{ $key = printf "0-%010d-%s" (int .Params.enrollment_order) (lower .Title) }}
+        {{ end }}
+        {{ $ranked = $ranked | append (dict "sort_key" $key "person" .) }}
+      {{ end }}
+      {{ $sorted_people := slice }}
+      {{ range sort $ranked "sort_key" }}
+        {{ $sorted_people = $sorted_people | append .person }}
+      {{ end }}
+      {{ $query = $sorted_people }}
+    {{ else }}
+      {{ $query = sort $query $sort_by $sort_order }}
+    {{ end }}
 
     {{if $query | and (gt (len $block.content.user_groups) 1) }}
       <div class="col-md-12">

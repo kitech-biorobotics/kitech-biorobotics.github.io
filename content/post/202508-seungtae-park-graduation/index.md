@@ -2,6 +2,7 @@
 title: "Seungtae Park completes his master's degree"
 event_date: "2025-08-01"
 event_date_label: "August 2025"
+event_date_precision: month
 date: "2025-08-01"
 publishDate: "2025-08-01"
 show_date: false

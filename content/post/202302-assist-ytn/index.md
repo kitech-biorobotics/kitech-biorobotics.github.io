@@ -2,6 +2,7 @@
 title: "YTN Science features the ASSIST walking-assistance robot"
 event_date: "2023-02-23"
 event_date_label: "February 23, 2023"
+event_date_precision: day
 date: "2023-02-23"
 publishDate: "2023-02-23"
 show_date: false

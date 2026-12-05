@@ -14,7 +14,7 @@ sections:
           - publication
         publication_type: article-journal
     design:
-      view: citation
+      view: publication-citation
       columns: "1"
 
   - block: collection
@@ -28,6 +28,6 @@ sections:
           - publication
         publication_type: paper-conference
     design:
-      view: citation
+      view: publication-citation
       columns: "1"
 ---

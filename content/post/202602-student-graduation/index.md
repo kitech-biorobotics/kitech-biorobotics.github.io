@@ -2,6 +2,7 @@
 title: "Ji-hoon Kang completes his master's degree"
 event_date: "2026-02-01"
 event_date_label: "February 2026"
+event_date_precision: month
 date: "2026-02-01"
 publishDate: "2026-02-01"
 show_date: false

@@ -2,7 +2,7 @@
 title: Bummo Ahn
 first_name: Bummo
 last_name: Ahn
-role: Principal Investigator<br>(Chief)
+role: Principal Investigator<br>(Group Leader)
 social:
   - icon: google-scholar
     label: "Bummo Ahn on Google Scholar"

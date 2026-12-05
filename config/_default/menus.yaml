@@ -9,7 +9,7 @@ main:
     url: /people/
     weight: 10
 
-  - name: PI
+  - name: Principal Investigators
     parent: team
     url: /people/#principal-investigators
     weight: 11

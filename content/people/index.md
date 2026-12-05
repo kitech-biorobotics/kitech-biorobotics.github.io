@@ -8,10 +8,10 @@ sections:
   - block: people
     id: principal-investigators
     content:
-      title: Principal investigators
+      title: Principal Investigators
       user_groups:
         - Principal Investigators
-      sort_by: Params.last_name
+      sort_by: Params.enrollment_order
       sort_ascending: true
     design:
       css_class: team-section
@@ -28,7 +28,7 @@ sections:
         - Graduate Students
         - Undergraduate Students
         - Visitors
-      sort_by: Params.last_name
+      sort_by: Params.enrollment_order
       sort_ascending: true
     design:
       css_class: team-section
@@ -42,7 +42,7 @@ sections:
       title: Alumni
       user_groups:
         - Alumni
-      sort_by: Params.last_name
+      sort_by: Params.enrollment_order
       sort_ascending: true
     design:
       css_class: team-section team-section--alumni

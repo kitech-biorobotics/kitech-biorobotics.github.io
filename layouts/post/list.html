@@ -1,0 +1,71 @@
+{{ define "main" }}
+  {{ $news := sort .RegularPages "Params.event_date" "desc" }}
+  {{ $paginator := .Paginate $news 10 }}
+
+  <main class="universal-wrapper news-board" aria-labelledby="news-heading">
+    <header class="news-board__intro">
+      <h1 id="news-heading">{{ .Title }}</h1>
+      {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+    </header>
+
+    {{ if $news }}
+      <p class="news-board__count">
+        {{ $paginator.TotalNumberOfElements }} updates
+        <span aria-hidden="true">&middot;</span>
+        Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}
+      </p>
+
+      <div class="news-board__columns" aria-hidden="true">
+        <span>Date</span><span>News</span><span>Category</span>
+      </div>
+      <ol class="news-board__list" aria-label="Latest news, newest first">
+        {{ range $paginator.Pages }}
+          {{ $eventDate := .Params.event_date | default .Date }}
+          {{ $dateValue := time.Format "2006-01-02" $eventDate }}
+          {{ if eq .Params.event_date_precision "month" }}
+            {{ $dateValue = time.Format "2006-01" $eventDate }}
+          {{ end }}
+          <li class="news-board__row">
+            <time class="news-board__date" datetime="{{ $dateValue }}">
+              {{ .Params.event_date_label | default (time.Format "January 2, 2006" $eventDate) }}
+            </time>
+            <h2 class="news-board__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            <span class="news-board__category">{{ with .Params.tags }}{{ index . 0 }}{{ else }}Lab{{ end }}</span>
+          </li>
+        {{ end }}
+      </ol>
+
+      {{ if gt $paginator.TotalPages 1 }}
+        <nav class="news-pagination" aria-label="News pages">
+          <ul>
+            <li>
+              {{ if $paginator.HasPrev }}
+                <a href="{{ $paginator.Prev.URL }}" rel="prev" aria-label="Previous news page">Previous</a>
+              {{ else }}
+                <span class="news-pagination__disabled" aria-disabled="true">Previous</span>
+              {{ end }}
+            </li>
+            {{ range $paginator.Pagers }}
+              <li>
+                {{ if eq .PageNumber $paginator.PageNumber }}
+                  <span class="news-pagination__current" aria-current="page" aria-label="Page {{ .PageNumber }}, current page">{{ .PageNumber }}</span>
+                {{ else }}
+                  <a href="{{ .URL }}" aria-label="News page {{ .PageNumber }}">{{ .PageNumber }}</a>
+                {{ end }}
+              </li>
+            {{ end }}
+            <li>
+              {{ if $paginator.HasNext }}
+                <a href="{{ $paginator.Next.URL }}" rel="next" aria-label="Next news page">Next</a>
+              {{ else }}
+                <span class="news-pagination__disabled" aria-disabled="true">Next</span>
+              {{ end }}
+            </li>
+          </ul>
+        </nav>
+      {{ end }}
+    {{ else }}
+      <p>No news has been published yet.</p>
+    {{ end }}
+  </main>
+{{ end }}

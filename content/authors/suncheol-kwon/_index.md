@@ -6,9 +6,6 @@ title: Suncheol Kwon
 first_name: Suncheol
 last_name: Kwon
 
-# Folder name
-authors:
-  - skwon
 
 superuser: false
 

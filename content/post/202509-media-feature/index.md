@@ -2,6 +2,7 @@
 title: "AirKNEE featured on SBS 8 News"
 event_date: "2025-09-09"
 event_date_label: "September 9, 2025"
+event_date_precision: day
 date: "2025-09-09"
 publishDate: "2025-09-09"
 show_date: false
