@@ -18,4 +18,22 @@ interests:
 - Human Motion Analysis
 ---
 
-Seungtae Park completed his master's degree in August 2025 and entered the PhD program in September 2025.
+Seungtae Park is a PhD student in the **KITECH Bio-Robotics Lab**.
+
+---
+
+## Research Interests
+
+- Wearable robotics
+- Biomechatronics
+- Human motion analysis
+
+---
+
+## Education
+
+**PhD program**\
+Since Sep. 2025
+
+**MS**\
+Completed Aug. 2025

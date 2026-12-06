@@ -17,3 +17,13 @@ interests:
 - Biomechatronics
 - Human Motion Analysis
 ---
+
+Sungeun Kim is a master's student in the **KITECH Bio-Robotics Lab**.
+
+---
+
+## Research Interests
+
+- Wearable robotics
+- Biomechatronics
+- Human motion analysis

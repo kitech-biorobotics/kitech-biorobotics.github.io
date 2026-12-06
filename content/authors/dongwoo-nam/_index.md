@@ -11,6 +11,14 @@ user_groups:
   - Alumni
 ---
 
-Dongwoo Nam completed his PhD in February 2024.
+Dongwoo Nam is an alumnus of the **KITECH Bio-Robotics Lab**.
 
-His doctoral research at the University of Science and Technology (UST) was supervised by Dr. Bummo Ahn, with supervision documented for 2017–2021.
+---
+
+## Education
+
+**PhD**\
+*University of Science and Technology (UST)*, Feb. 2024
+
+Advisor: Dr. Bummo Ahn\
+Doctoral supervision recorded: 2017–2021

@@ -1,0 +1,37 @@
+{{ define "main" }}
+  {{ if and .File .Content }}
+    {{ $isAlumnus := in (.Params.user_groups | default slice) "Alumni" }}
+    <main id="profile-page" class="pt-5 member-profile">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-4">
+            <div id="profile">
+              {{ if not $isAlumnus }}
+                {{ with (.Resources.ByType "image").GetMatch "*avatar*" }}
+                  {{ $avatar := .Fill "270x270 Center" }}
+                  <img class="avatar avatar-circle" width="{{ $avatar.Width }}" height="{{ $avatar.Height }}" src="{{ $avatar.RelPermalink }}" alt="{{ $.Title }}">
+                {{ end }}
+              {{ end }}
+              <div class="portrait-title">
+                <h2>{{ .Title }}</h2>
+                {{ with .Params.role }}<h3>{{ . | markdownify }}</h3>{{ end }}
+                {{ range .Params.organizations }}
+                  <h3>{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .name }}{{ if .url }}</a>{{ end }}</h3>
+                {{ end }}
+              </div>
+              {{ with .Params.social }}{{ partial "social_links" $ }}{{ end }}
+            </div>
+          </div>
+          <div class="col-12 col-lg-8 member-biography">
+            <h1>Biography</h1>
+            <div class="article-style">{{ .Content }}</div>
+          </div>
+        </div>
+      </div>
+    </main>
+  {{ else }}
+    <main class="universal-wrapper pt-3">
+      <h1>{{ .Title }}</h1>
+    </main>
+  {{ end }}
+{{ end }}

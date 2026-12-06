@@ -10,4 +10,11 @@ user_groups:
   - Alumni
 ---
 
-Ji-hoon Kang completed his master's degree in February 2026.
+Ji-hoon Kang is an alumnus of the **KITECH Bio-Robotics Lab**.
+
+---
+
+## Education
+
+**MS**\
+Completed Feb. 2026

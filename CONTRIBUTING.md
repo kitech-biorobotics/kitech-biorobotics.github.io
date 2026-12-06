@@ -10,6 +10,7 @@
 | 상단 메뉴와 Team·Publications 하위 메뉴 | [`config/_default/menus.yaml`](config/_default/menus.yaml) |
 | Team 영역·그룹 구성 | [`content/people/index.md`](content/people/index.md) |
 | 멤버 이름·역할·이력·사진·소셜 링크 | `content/authors/<이름-slug>/_index.md`, 같은 폴더의 `avatar.*` |
+| Biography 공통 화면 | `layouts/authors/list.html`, `assets/scss/profiles.scss` |
 | 논문 서지정보 | `content/publication/<논문-slug>/index.md`, `cite.bib`, [`publications.bib`](publications.bib) |
 | 특허 등록정보·명칭·상세 링크 | [`data/patents.json`](data/patents.json), [`content/patent/_index.md`](content/patent/_index.md) |
 | 논문 목록 구성·버튼 | [`content/publication/_index.md`](content/publication/_index.md), `layouts/partials/views/publication-citation.html`, `layouts/partials/publications/links.html` |
@@ -39,12 +40,14 @@ draft: true
 확인된 소속과 연구 소개를 작성합니다.
 ```
 
-- 현재 그룹은 `Principal Investigators`, `Researchers`, `Graduate Students`, `Alumni`입니다. 박사후연구원은 `Researchers`, 졸업생은 `Alumni`에 넣습니다. 검토 후 `draft: true`를 제거하면 일반 빌드에 포함됩니다.
+- 현재 그룹은 `Principal Investigators`, `Researchers`, `Graduate Students`, `Incoming Students`, `Alumni`입니다. 박사후연구원은 `Researchers`, 합류 예정자는 `Incoming Students`, 졸업생은 `Alumni`에 넣습니다. 예정자의 날짜를 재학·졸업 날짜로 표시하지 않습니다. 검토 후 `draft: true`를 제거하면 일반 빌드에 포함됩니다.
 - 기존 인물의 그룹이 바뀌면 **기존 프로필 파일을 수정**합니다. 다른 폴더에 같은 사람을 다시 만들지 않습니다. 일부 기존 약칭 폴더도 있으므로 `title`, `slug`, 논문의 `authors`를 함께 검색하세요.
 - 공개 주소는 `/author/<slug>/`입니다. 폴더명이나 `slug` 변경은 기존 링크와 논문 저자 연결에 영향을 줍니다. 현재 `disableAliases: true`이므로 `aliases` 필드만 추가해 이전 주소가 유지된다고 가정하지 않습니다.
 - `enrollment_order`는 확인된 입학·합류 **순서**입니다. 현재 학생은 Seungtae Park `1`, Siwoo Kim `2`, Sungeun Kim `3`, Yoonhyuk Jang `3`, Yurong Xu `4`입니다. 같은 값은 같은 기수이며 이름순으로 표시됩니다. 다음 멤버의 순서가 확인된 경우에만 필드를 추가합니다.
 - 순서가 없는 멤버는 확인된 순서 뒤에서 안정적인 이름순으로 표시됩니다. Alumni의 미확인 입학연도나 순서를 졸업일·논문 연도로 추정하지 않습니다.
 - 확인된 본인 사진만 `avatar.*`로 추가합니다. 사진이 없으면 이니셜 원형이 자동 표시됩니다. 다른 사람의 사진이나 템플릿 사진을 복사하지 않습니다.
+
+Alumni는 사진과 이니셜 없는 텍스트 목록입니다. 상세 biography에서도 졸업생 사진을 표시하지 않습니다. Biography는 권순철 프로필의 제목 순서와 표현 형식을 따르되, 확인된 내용이 없는 절은 만들지 않습니다. 논문은 Publications에서 관리하며 프로필 아래에 자동 논문 목록을 붙이지 않습니다.
 
 PI 표기는 **Principal Investigators**, Bummo Ahn의 역할에는 **Group Leader**를 유지합니다. 상세 규칙은 [콘텐츠 규칙](_tools/content-guide.md)을 따릅니다.
 

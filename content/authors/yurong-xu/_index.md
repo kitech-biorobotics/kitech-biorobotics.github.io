@@ -10,4 +10,4 @@ user_groups:
   - Graduate Students
 ---
 
-Yurong Xu is a master's student in the KITECH Bio-Robotics Lab.
+Yurong Xu is a master's student in the **KITECH Bio-Robotics Lab**.

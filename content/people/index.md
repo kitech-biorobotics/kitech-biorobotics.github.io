@@ -28,6 +28,7 @@ sections:
         - Graduate Students
         - Undergraduate Students
         - Visitors
+        - Incoming Students
       sort_by: Params.enrollment_order
       sort_ascending: true
     design:
@@ -46,6 +47,7 @@ sections:
       sort_ascending: true
     design:
       css_class: team-section team-section--alumni
+      show_avatar: false
       show_interests: false
       show_role: true
       show_social: false
