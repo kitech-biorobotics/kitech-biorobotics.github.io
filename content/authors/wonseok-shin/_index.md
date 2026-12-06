@@ -13,14 +13,17 @@ organizations:
   - name: Korea Institute of Industrial Technology (KITECH)
     url: https://www.kitech.re.kr
 
-bio: Researcher working on robotic actuation systems, biomechatronics, and wearable robotic technologies.
+email: wsshin@kitech.re.kr
+
+bio: Robotics researcher specializing in actuator design and control, mechanical transmissions, and mechatronics.
 
 interests:
   - Robotic Actuator Design
-  - Biomechatronics
-  - Wearable Robotics
-  - Robot Control Systems
-  - Manufacturing Technologies
+  - Backdrivable Transmissions
+  - Variable-Stiffness Actuation
+  - Robot Platform Design
+  - Electric Motor Design and Analysis
+  - Mechatronics and Manufacturing
 
 social:
   - icon: globe
@@ -31,59 +34,78 @@ social:
     label: "Wonseok Shin on Google Scholar"
     icon_pack: ai
     link: https://scholar.google.com/citations?user=Img3mesAAAAJ
+  - icon: envelope
+    label: "Email Wonseok Shin"
+    icon_pack: fas
+    link: mailto:wsshin@kitech.re.kr
 
 user_groups:
   - Principal Investigators
 ---
 
-Wonseok Shin is a principal researcher at the **Korea Institute of Industrial Technology (KITECH)**. His research focuses on robotic actuation systems, biomechatronics, and advanced mechatronic technologies for wearable and assistive robotic platforms.
+Dr. Wonseok Shin is a **Senior Researcher** at the **Korea Institute of Industrial Technology (KITECH)** and a **Principal Investigator** in the KITECH Bio-Robotics Lab.
 
-His work explores the design and control of robotic actuators, transmission systems, and mechanical architectures that enable high-performance human–robot interaction.
+He studies actuation mechanisms for robots that interact physically with people. His research focuses on modeling, analyzing, and designing gear transmissions that combine high stiffness with backdrivability, together with variable-stiffness actuators and electric motors.
 
 ---
 
 ## Research Interests
 
-- Robotic actuator design and control  
-- Biomechatronics and wearable robotic systems  
-- Robot transmission mechanisms  
-- Human–robot interaction systems  
-- Mechatronic system design and manufacturing  
+- Robotic actuator design and control
+- Backdrivable gear reducers and robot transmissions
+- Variable-stiffness actuation
+- Robot platform design
+- Electric motor design and analysis
+- Mechatronics and manufacturing
 
 ---
 
 ## Professional Experience
 
-**Principal Researcher**  
-Korea Institute of Industrial Technology (KITECH)
+**Senior Researcher**\
+*Korea Institute of Industrial Technology (KITECH)*\
+Oct. 2024 – Present
 
-**Senior Researcher**  
-Korea Institute of Industrial Technology (KITECH)
-
----
-
-## Research Areas
-
-His research primarily focuses on the development of high-performance robotic actuation technologies and mechanical systems that enable wearable robotics and human-centered robotic platforms.
-
-Key topics include:
-
-- Backdrivable robotic actuators
-- Mechanical transmission design
-- High-performance mechatronic systems
-- Human-centered robotic platforms
+**Postdoctoral Researcher**\
+*Korea Institute of Industrial Technology (KITECH)*\
+Feb. 2023 – Sep. 2024
 
 ---
 
-## Selected Publications
+## Education
 
-Representative publications include works on robotic actuation, wearable robotics, and biomechatronic systems.
+**PhD in Mechanical Engineering**\
+*KAIST*, Feb. 2023
 
-(Full publication list is available below.)
+Thesis: *A continuously variable transmission for physically interacting robot*
+
+**MS in Mechanical Engineering**\
+*KAIST*, Feb. 2018
+
+Thesis: *Estimation and Validation of Dynamic Ankle Impedance for Accurate Ankle Spasticity Assessment*
+
+**BS in Mechanical Engineering**\
+*Hanyang University*, Feb. 2016
+
+---
+
+## Honors and Awards
+
+- Best Application Paper Award, International Conference on Ubiquitous Robots (UR 2025), coauthor of the AirKNEE paper, July 2025
+- Best Award (최우수상), Korean Society for Precision Engineering Spring Conference, May 2018
+
+---
+
+## Professional Activities
+
+- Invited speaker, Korean Society of Mechanical Engineers, Dynamics, Control and Robotics Division Spring Conference, 2026: “High-stiffness backdrivable gear reducers for robot joints”
 
 ---
 
 ## Contact
 
-KITECH Bio-Robotics Lab  
+**KITECH Bio-Robotics Lab**\
 Korea Institute of Industrial Technology
+
+Email: [wsshin@kitech.re.kr](mailto:wsshin@kitech.re.kr)\
+Website: [Wonseok Shin's personal website](https://sites.google.com/view/wonseok-shin/)

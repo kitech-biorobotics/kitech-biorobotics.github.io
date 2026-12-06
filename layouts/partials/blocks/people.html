@@ -9,8 +9,12 @@
 {{ $show_interests := $block.design.show_interests | default true }}
 {{ $show_organizations := $block.design.show_organizations | default false }}
 {{ $show_role := $block.design.show_role | default true }}
+{{ $show_avatar := true }}
+{{ if isset $block.design "show_avatar" }}
+  {{ $show_avatar = $block.design.show_avatar }}
+{{ end }}
 
-<div class="row justify-content-center people-widget">
+<div class="row justify-content-center people-widget{{ if not $show_avatar }} people-widget--text{{ end }}">
   {{ with $block.content.title }}
     <div class="section-heading col-12 mb-3 text-center">
       <h1 class="mb-0">{{ . | markdownify | emojify }}</h1>
@@ -57,14 +61,20 @@
       </div>
     {{end}}
 
+    {{ if and $query (not $show_avatar) }}
+      <div class="col-12">
+        <ul class="people-text-list" role="list">
+    {{ end }}
+
     {{ range $query }}
-      {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
       {{/* Get link to user's profile page. */}}
       {{ $link := "" }}
       {{ with site.GetPage (printf "/authors/%s" (path.Base .File.Dir)) }}
         {{ $link = .RelPermalink }}
       {{ end }}
+      {{ if $show_avatar }}
       <div class="col-12 col-sm-auto people-person">
+        {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
         {{ $src := "" }}
         {{ if site.Params.features.avatar.gravatar }}
           {{ $src = printf "https://s.gravatar.com/avatar/%s?s=150" (md5 .Params.email) }}
@@ -89,6 +99,9 @@
             <span class="avatar avatar-placeholder {{ if eq $avatar_shape "square" }}avatar-square{{ else }}avatar-circle{{ end }}" role="img" aria-label="{{ .Title }} — initials">{{ upper $initials }}</span>
           {{ end }}
         {{ if $link }}</a>{{ end }}
+      {{ else }}
+      <li class="people-person people-person--text">
+      {{ end }}
 
         <div class="portrait-title">
           <h2>{{with $link}}<a href="{{.}}">{{end}}{{ .Title }}{{if $link}}</a>{{end}}</h2>
@@ -98,6 +111,10 @@
           {{ if $show_social }}{{ partial "social_links" . }}{{ end }}
           {{ if and $show_interests .Params.interests }}<p class="people-interests">{{ delimit .Params.interests ", " | markdownify | emojify }}</p>{{ end }}
         </div>
+      {{ if $show_avatar }}</div>{{ else }}</li>{{ end }}
+    {{ end }}
+    {{ if and $query (not $show_avatar) }}
+        </ul>
       </div>
     {{ end }}
   {{ end }}

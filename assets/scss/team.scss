@@ -64,6 +64,45 @@
   color: #edf1f5;
 }
 
+.team-section .people-text-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+
+  .people-person--text {
+    margin: 0;
+    padding-block: .75rem;
+    border-bottom: 1px solid #dfe5eb;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  .portrait-title {
+    display: grid;
+    grid-template-columns: minmax(9rem, .85fr) minmax(12rem, 1fr) minmax(0, 1.5fr);
+    align-items: baseline;
+    gap: .25rem 1rem;
+
+    h2,
+    h3 {
+      margin: 0;
+    }
+  }
+}
+
+.dark .team-section .people-person--text {
+  border-color: #435061;
+}
+
+@media (max-width: 767px) {
+  .team-section .people-text-list .portrait-title {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 575px) {
   .team-section {
     padding-block: 1.5rem;

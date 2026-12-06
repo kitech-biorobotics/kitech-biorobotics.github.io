@@ -9,4 +9,14 @@ user_groups:
   - Alumni
 ---
 
-Woonjae Choi is an M.S. alumnus of the University of Science and Technology (UST) and a former member of the KITECH Bio-Robotics Lab. His master's research was supervised by Dr. Bummo Ahn during 2016–2020.
+Woonjae Choi is an alumnus of the **KITECH Bio-Robotics Lab**.
+
+---
+
+## Education
+
+**MS**\
+*University of Science and Technology (UST)*
+
+Advisor: Dr. Bummo Ahn\
+Master's research supervision: 2016–2020

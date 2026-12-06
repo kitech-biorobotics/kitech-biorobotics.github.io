@@ -1,0 +1,24 @@
+.member-profile {
+  .member-biography > h1 {
+    margin: 0 0 1rem;
+    text-align: left;
+  }
+
+  .article-style > hr {
+    margin-block: 1.25rem;
+  }
+
+  .network-icon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .3rem .65rem;
+    margin-top: .75rem;
+
+    li { margin: 0; }
+  }
+}
+
+@media (max-width: 991px) {
+  .member-profile .member-biography { margin-top: .75rem; }
+}

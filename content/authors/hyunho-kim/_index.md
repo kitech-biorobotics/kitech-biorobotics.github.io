@@ -8,4 +8,4 @@ user_groups:
   - Researchers
 ---
 
-Hyunho Kim is a postdoctoral researcher in the KITECH Bio-Robotics Lab.
+Hyunho Kim is a postdoctoral researcher in the **KITECH Bio-Robotics Lab**.
