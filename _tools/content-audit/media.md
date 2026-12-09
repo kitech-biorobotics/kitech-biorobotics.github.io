@@ -47,3 +47,11 @@ The added flat front matter is `media_title`, `outlet`, `youtube_id`, `source_ur
 ## Player validation
 
 The Cloud test browser initially rejected the embedding service certificate. A QA-only context using the environment-compatible trust setting reached all three embed documents with HTTP 200. SBS and DongA showed their expected player/title; YTN showed an actual unavailable-video message and was converted to an article card. This checks player availability, not uninterrupted video playback. Production browser security settings were not changed.
+
+## Owner-requested KITECH video, 2026-12-09
+
+Added [YouTube video `mKzOmVwSqM8`](https://www.youtube.com/watch?v=mKzOmVwSqM8) once at `/media/kitech-human-like-robot-motion/`, as explicitly requested for both websites. This extends the initial external-news selection with a video from the institute's own channel. YouTube oEmbed metadata retrieved through Noembed identifies **KITECH** (`https://www.youtube.com/@KITECHYOUTUBE`) and the exact title **비싸게 산 로봇이 ‘금쪽이’? 로봇은 어떻게 사람처럼 움직일까? 🤖**. The YouTube privacy-enhanced player independently showed the same title/channel and reported `isPlayable: true` without an error with the site referrer. This verifies player availability, not uninterrupted end-to-end playback.
+
+The video ID was absent from both prior media collections. The owner-requested video is placed after the featured SBS card. The upload date was not established, so `event_date` and any visible upload-date claim are omitted. `date` and `publishDate` record the website addition date, **2026-12-09**. Media cards sort by their content date and display a report date only when `event_date` is recorded. The original three cards retain their order relative to each other, verified dates, and canonical URLs. No personal-appearance or additional research-result claim is inferred from the title.
+
+The collection now has four cards, with three video embeds and one article-only card. News remains a separate collection. The personal website receives the same video in its own repository under the owner's explicit request.

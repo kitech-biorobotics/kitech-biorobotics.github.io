@@ -1,5 +1,5 @@
 {{ define "main" }}
-  {{ $coverage := sort .RegularPages "Params.event_date" "desc" }}
+  {{ $coverage := .RegularPages.ByDate.Reverse }}
   {{ $stories := slice }}
   {{ range where $coverage "Params.featured" true }}{{ $stories = $stories | append . }}{{ end }}
   {{ range where $coverage "Params.featured" "ne" true }}{{ $stories = $stories | append . }}{{ end }}
@@ -30,8 +30,10 @@
           <div class="lab-media-card__body">
             <p class="lab-media-card__meta">
               <span lang="ko">{{ .Params.outlet }}</span>
-              <span aria-hidden="true"> · </span>
-              <time datetime="{{ .Params.event_date }}">{{ time.Format "2006.01.02" .Params.event_date }}</time>
+              {{ with .Params.event_date }}
+                <span aria-hidden="true"> · </span>
+                <time datetime="{{ . }}">{{ time.Format "2006.01.02" . }}</time>
+              {{ end }}
             </p>
             <h2 class="lab-media-card__title" lang="ko"><a href="{{ .RelPermalink }}">{{ $mediaTitle }}</a></h2>
             {{ with .Params.media_description }}<p class="lab-media-card__description" lang="ko">{{ . }}</p>{{ end }}

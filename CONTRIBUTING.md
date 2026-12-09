@@ -85,11 +85,12 @@ draft: true
 
 ## Media 보도 추가
 
-Media는 **2022년 1월 1일 이후**에 나온 외부 보도를 소개합니다. 현재 개인 홈페이지의 `_data/media.yml`과 `_data/media_news.yml`에서 선정한 서로 다른 보도 주제 3건을 `content/media/`에 보관합니다. 개인 홈페이지는 출처 확인용이며 이 저장소에서 수정하지 않습니다.
+Media는 **2022년 1월 1일 이후**에 나온 외부 보도와 소유자가 직접 추가 요청한 연구 영상을 소개합니다. 현재 개인 홈페이지에서 선정한 보도 3건과 KITECH 공식 채널 영상 1건을 `content/media/`에 보관합니다.
 
 - 하나의 연구 보도 주제는 카드 하나로 유지합니다. 같은 내용의 방송·YouTube·텍스트 기사는 별도 카드로 복제하지 말고 대표 원문에 연결합니다. SBS AirKNEE 보도의 YTN 영상은 `related_url` 링크입니다.
 - 영문 `title`, `summary`, 본문과 기존 날짜 필드는 유지합니다. 원문의 한국어 제목은 `media_title`, 언론사는 `outlet`, 검증한 영상 ID는 `youtube_id`, 원문 링크는 `source_url`에 작성합니다. 관련 보도가 있으면 `related_url`과 `related_label`을 함께 넣습니다. 원자료에 짧은 설명이 있는 경우에만 `media_description`을 추가합니다.
 - `featured: true`는 현재 SBS 지상파 보도에만 지정합니다. 다른 보도는 `false`로 두며 중요도를 추정해서 바꾸지 않습니다.
+- 확인되지 않은 영상 업로드 날짜는 `event_date`에 채우지 않습니다. 이 필드가 없으면 카드에서 날짜를 생략합니다. 목록은 `date` 최신순이며 SBS를 먼저 표시합니다. 새 영상의 `date`·`publishDate`는 홈페이지 등록일로 사용할 수 있으나 업로드 날짜로 표현하지 않습니다.
 - 사용 가능한 영상은 `youtube_id`와 상세 본문의 `{{< youtube VIDEO_ID >}}`로 표시합니다. 영상이 재생 불가이면 해당 ID·shortcode·시청 링크를 제거하고 원문 기사 카드로 제공합니다. 현재 YTN 2023 보도가 이에 해당합니다. 임베드에 자동 재생을 설정하지 않고 기사 전문을 복사하지 않습니다.
 - 이전 News에서 이동한 3건은 `url: "/post/<기존-slug>/"`를 명시해 공개 주소를 유지합니다. `disableAliases: true`이므로 `aliases`에 의존하거나 URL 필드를 지우지 않습니다. 새 보도는 `content/media/<새-slug>/index.md`에 만들고 기본 `/media/<새-slug>/` 주소를 사용합니다.
 - `content/post/`에는 동일한 보도 사본을 남기지 않습니다. 홈 Latest News는 `post` 폴더만 조회하므로 내부 뉴스만 표시됩니다. Media 목록에 묶이도록 이동한 보도에 `type: post`를 지정하지 않습니다.
