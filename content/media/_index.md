@@ -1,4 +1,4 @@
 ---
 title: Media
-summary: "Selected external coverage of the KITECH Bio-Robotics Lab since 2022."
+summary: "Selected media coverage and research videos from the KITECH Bio-Robotics Lab."
 ---
